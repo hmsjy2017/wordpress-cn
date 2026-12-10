@@ -2,7 +2,7 @@
 # This file is distributed under the same license as the WordPress - 7.2.x - Development - Administration - Network Admin package.
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-08-19 12:13:42+0000\n"
+"PO-Revision-Date: 2026-12-09 19:56:02+0000\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -10,6 +10,23 @@ msgstr ""
 "X-Generator: GlotPress/4.1.0\n"
 "Language: zh_CN\n"
 "Project-Id-Version: WordPress - 7.2.x - Development - Administration - Network Admin\n"
+
+#: wp-admin/network/users.php:289
+msgid "You can sort the table by clicking on any of the table headings."
+msgstr "点击任意表头即可对表格进行排序。"
+
+#: wp-admin/network/sites.php:32
+msgid "This is the main table of all sites on this network."
+msgstr "此表格列出了该站点网络中的全部站点。"
+
+#. translators: %s: New network admin email address.
+#: wp-admin/network/settings.php:184
+msgid "The network admin email address has not been updated yet. Please check the inbox at %s for a confirmation email."
+msgstr "站点网络管理员电子邮箱尚未完成更新，请前往 %s 的收件箱查收确认邮件。"
+
+#: wp-admin/network/settings.php:165
+msgid "Network admin email updated."
+msgstr "站点网络管理员电子邮箱已更新。"
 
 #: wp-admin/network/users.php:343
 msgid "No users were deleted because no user was selected for content reassignment."

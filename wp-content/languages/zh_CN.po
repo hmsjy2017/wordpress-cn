@@ -2,7 +2,7 @@
 # This file is distributed under the same license as the WordPress - 7.2.x - Development package.
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-07 09:24:00+0000\n"
+"PO-Revision-Date: 2026-12-10 15:58:09+0000\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -286,6 +286,163 @@ msgstr "1 月"
 msgid "Uncategorized"
 msgstr "未分类"
 
+#: wp-includes/rest-api/endpoints/class-wp-rest-comments-controller.php:2782
+msgid "A note reply must be attached to a note on the same post."
+msgstr "批注回复必须附加到同一篇文章的批注中。"
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-comments-controller.php:1274
+#: wp-admin/includes/comment.php:315
+msgid "A note with replies or reactions cannot be moved to another post."
+msgstr "带有回复或回应的批注无法移至其他文章。"
+
+#: wp-includes/blocks/navigation-link/block.json
+msgctxt "block title"
+msgid "Navigation Link"
+msgstr "导航链接"
+
+#: wp-includes/blocks/more/block.json
+msgctxt "block description"
+msgid "Content before this block is shown in the excerpt on blog and archive pages. Where a theme shows the full content instead, visitors get a “Read more” link to the rest of the post."
+msgstr "此区块之前的内容会显示在博客和归档页面的摘要中。如果所用主题显示的是全文，访客则会看到一个“阅读更多”链接，点击即可查看文章的其余部分。"
+
+#: wp-includes/theme.json
+msgctxt "Text shadow name"
+msgid "Strong"
+msgstr "浓"
+
+#: wp-includes/theme.json
+msgctxt "Text shadow name"
+msgid "Light"
+msgstr "淡"
+
+#: wp-includes/js/dist/editor.js:109706 wp-admin/includes/image-edit.php:178
+msgid "Restore original image"
+msgstr "恢复原始图片"
+
+#: wp-includes/js/dist/editor.js:55201
+#: wp-includes/js/dist/script-modules/core-fields/page.js:1136
+#: wp-admin/includes/file.php:40
+msgid "Privacy Policy Page"
+msgstr "隐私政策页面"
+
+#. translators: %s: state name, e.g. "Hover" or "Tablet".
+#. translators: %s: Importer name.
+#. translators: %s: Plugin name and version.
+#. translators: %s: Plugin name.
+#: wp-includes/js/dist/block-editor.js:127720 wp-admin/import.php:209
+#: wp-admin/includes/class-wp-plugin-install-list-table.php:657
+#: wp-admin/includes/class-wp-plugin-install-list-table.php:909
+#: wp-admin/includes/class-wp-plugins-list-table.php:1292
+#: wp-admin/includes/class-wp-plugins-list-table.php:1784
+msgid "More information about %s"
+msgstr "关于 %s 的更多信息"
+
+#: wp-includes/user.php:4036 wp-admin/user-edit.php:612
+msgctxt "user email change"
+msgid "Cancel request"
+msgstr "取消请求"
+
+#: wp-includes/view-config.php:389 wp-includes/js/dist/block-editor.js:13489
+#: wp-includes/js/dist/edit-site.js:81306
+msgid "Site patterns"
+msgstr "站点区块样板"
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-view-config-controller.php:485
+msgid "Column styles keyed by field id, for the columns listed in the view fields. The primary column (title, media, and description fields) ignores these styles; in the table layout it takes the width left over by the other columns, or the last column does when there is no primary column."
+msgstr "以字段 ID 为键的列样式，对应视图字段中所列出的各列。主要列（标题、媒体和描述字段）会忽略这些样式；在表格布局中，主要列占据其他列留下的剩余宽度；如果不存在主要列，则由最后一列占据该剩余宽度。"
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-view-config-controller.php:465
+msgid "The horizontal alignment of the column content."
+msgstr "列内容的水平对齐方式。"
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-view-config-controller.php:461
+msgid "The minimum width of the column."
+msgstr "列的最小宽度。"
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-view-config-controller.php:457
+msgid "The maximum width of the column."
+msgstr "列的最大宽度。"
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-view-config-controller.php:453
+msgid "The width of the column."
+msgstr "列的宽度。"
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-attachments-controller.php:536
+msgid "The url parameter cannot be combined with an uploaded file."
+msgstr "url 参数不能与已上传的文件同时使用。"
+
+#: wp-includes/interactivity-api/class-wp-interactivity-api.php:1682
+msgid "The \"data-wp-html\" directive requires a reference that resolves to the value returned by wp_interactivity_as_dangerous_html(). Other values, such as strings of HTML, are not rendered and the content of the element is removed."
+msgstr "“data-wp-html”指令需要一个可以解析为 wp_interactivity_as_dangerous_html() 返回值的引用。其他值，例如 HTML 字符串，不会被渲染，且该元素的内容将被移除。"
+
+#: wp-includes/class-wp-xmlrpc-server.php:326
+msgid "The username and password arguments should be strings."
+msgstr "username 和 password 参数应为字符串。"
+
+#: wp-includes/class-wp-xmlrpc-server.php:851
+msgid "The fields argument must be an array."
+msgstr "fields 参数必须是一个数组。"
+
+#: wp-includes/abilities/class-wp-abilities-users.php:503
+msgid "The nickname for the user. Present when the current user can view it."
+msgstr "用户的昵称。在当前用户有权查看时显示。"
+
+#: wp-includes/abilities/class-wp-abilities-users.php:256
+msgid "The has_published_posts filter must be true or list one or more post type names."
+msgstr "has_published_posts 筛选条件必须为 true，或列出一个或多个文章类型名称。"
+
+#: wp-includes/abilities/class-wp-abilities-users.php:228
+msgid "The roles filter must list one or more role names."
+msgstr "roles 筛选条件必须列出一个或多个角色名称。"
+
+#: wp-includes/abilities/class-wp-abilities-content.php:1237
+msgid "Filter by the post author, given as the `id` or the `slug` the `author` field of a post returns. An `id` matches the author ID stored on the post, even when that user no longer exists. A `slug` that names no user or a user the current user may not see, as the `author` field reports them, or an `id` and a `slug` that name different users, match no post. Only supported for post types that support authors."
+msgstr "按照文章作者名称筛选，给定文章的 `author` 字段所返回的 `id` 或 `slug`。`id` 将会匹配文章所储存的作者 ID，即便该用户已不存在。若 `slug` 没有用户与之关联，或者关联到的用户对当前用户不可见（由 `author` 的返回值决定），又或者 `id` 与 `slug` 关联到的是不同的用户，则在这些情况下不会匹配到任何内容。仅在文章类型支持作者时适用。"
+
+#: wp-includes/abilities/class-wp-abilities-content.php:1234
+msgid "The author's user slug (nicename), as `author.slug` is returned and as the REST API users endpoint returns it in `slug`."
+msgstr "作者的用户别名（友好名称），与 `author.slug` 的返回值一致，以及与 REST API 用户端点的返回值中的 `slug` 字段一致。"
+
+#: wp-includes/abilities/class-wp-abilities-content.php:1104
+msgid "The parent post ID. Present for hierarchical post types."
+msgstr "父级文章的 ID。仅适用于具有层级结构的文章类型。"
+
+#: wp-includes/abilities/class-wp-abilities-content.php:1100
+msgid "The post author. Present when the post type supports authors."
+msgstr "文章作者。仅在文章类型支持作者时提供。"
+
+#: wp-includes/abilities/class-wp-abilities-content.php:1093
+msgid "The author's display name, as the REST API users endpoint returns it in `name`. Null when the author no longer exists or the current user may not see them."
+msgstr "作者的显示名称，对应 REST API 用户端点返回的 `name` 字段。当作者已不存在或当前用户无权查看该作者时，值为 null。"
+
+#: wp-includes/abilities/class-wp-abilities-content.php:1081
+msgid "The post content. Present when the post type supports the editor."
+msgstr "文章内容。仅在文章类型支持编辑器时提供。"
+
+#: wp-includes/abilities/class-wp-abilities-content.php:1062
+msgid "The post excerpt. Present when the post type supports excerpts."
+msgstr "文章摘要。仅在文章类型支持摘要时提供。"
+
+#: wp-includes/abilities/class-wp-abilities-content.php:1055
+msgid "The rendered post excerpt (HTML). Empty when withheld for a password-protected post."
+msgstr "渲染后的文章摘要（HTML）。对于受密码保护的文章，摘要无法提供，此处为空。"
+
+#: wp-includes/abilities/class-wp-abilities-content.php:1070
+msgid "The raw, unfiltered post content (block markup). Present when the current user can edit the post."
+msgstr "未经过滤的原始文章内容（区块标记）。仅在当前用户有权编辑该文章时提供。"
+
+#: wp-includes/abilities/class-wp-abilities-content.php:1074
+msgid "The rendered post content. Empty when withheld for a password-protected post."
+msgstr "渲染后的文章内容。对于受密码保护的文章，内容无法提供，此处为空。"
+
+#: wp-includes/abilities/class-wp-abilities-content.php:1089
+msgid "The user ID of the author, as the `author.id` filter takes it."
+msgstr "作者的用户 ID，与 `author.id` 筛选条件接受的值相同。"
+
+#: wp-includes/abilities/class-wp-abilities-content.php:1097
+msgid "The author's user slug (nicename), as the REST API users endpoint returns it in `slug`, and as the `author.slug` filter takes it. Null when the author no longer exists or the current user may not see them."
+msgstr "作者的用户别名（友好名称），对应 REST API 用户端点返回值中的 `slug` 字段，也是 `author.slug` 筛选条件接受的值。当作者已不存在或当前用户无权查看该作者时，值为 null。"
+
 #: wp-includes/abilities/class-wp-abilities-content.php:985
 msgid "The post status."
 msgstr "文章状态"
@@ -297,6 +454,15 @@ msgstr "文章类型"
 #: wp-includes/abilities/class-wp-abilities-content.php:977
 msgid "The post ID."
 msgstr "文章 ID"
+
+#: wp-includes/abilities/class-wp-abilities-content.php:414
+#: wp-includes/abilities/class-wp-abilities-users.php:186
+msgid "The where filter must be an object."
+msgstr "where 的筛选条件必须为一个对象。"
+
+#: wp-includes/abilities/class-wp-abilities-content.php:146
+msgid "Retrieves a paginated list of the readable posts of a post type exposed to abilities, filtered by any of post IDs, slugs, status, author, and parent. Requires an authenticated user. Filters are exact-match only; the ability does not perform full-text search."
+msgstr "在那些开放能力的文章类型中，以分页列表的形式获取可读文章，并以文章的 ID、别名、状态、作者或者上级内容来筛选。要求已认证的用户。筛选条件为精确匹配；能力不会执行全文搜索。"
 
 #: wp-includes/abilities/class-wp-abilities-content.php:145
 msgid "Query Content"
@@ -1031,10 +1197,6 @@ msgstr "用户的登录标识符。一旦设定就无法更改。"
 msgid "URL-friendly slug for the user. Defaults to the username."
 msgstr "适合在 URL 中使用的用户别名。默认为用户名。"
 
-#: wp-includes/abilities.php:173
-msgid "User Nicename"
-msgstr "用户别名"
-
 #: wp-includes/abilities.php:169
 msgid "Public-facing name selected by the user."
 msgstr "用户选择的公开显示名称。"
@@ -1047,6 +1209,10 @@ msgstr "WordPress 版本"
 #: wp-includes/abilities.php:94
 msgid "The site locale in dash form (e.g. en-US)."
 msgstr "站点的语言区域代码，使用连字符格式（例如 en-US）。"
+
+#: wp-includes/abilities.php:173
+msgid "User Nicename"
+msgstr "用户友好名称"
 
 #: wp-includes/abilities.php:88
 msgid "Site Charset"
@@ -2487,10 +2653,6 @@ msgstr "抱歉，您不能执行这项能力。"
 msgid "Unable to flip this image."
 msgstr "无法翻转此图片。"
 
-#: wp-includes/user.php:2396
-msgid "Cannot create a user with an empty nicename."
-msgstr "无法创建一个昵称为空的用户。"
-
 #. translators: %s is the throwable class name
 #. translators: %s is the class name
 #: wp-includes/template.php:1094 wp-includes/template.php:1133
@@ -2518,6 +2680,10 @@ msgstr "将结果集限制为特定媒体类型的附件。"
 #: wp-includes/rest-api/endpoints/class-wp-rest-attachments-controller.php:2153
 msgid "Limit result set to attachments of a particular MIME type or MIME types."
 msgstr "将结果集限制为特定 MIME 类型的附件。"
+
+#: wp-includes/user.php:2396
+msgid "Cannot create a user with an empty nicename."
+msgstr "无法创建一个友好名称为空的用户。"
 
 #: wp-includes/html-api/class-wp-html-processor.php:318
 #: wp-includes/html-api/class-wp-html-processor.php:371
@@ -4098,6 +4264,11 @@ msgctxt "action label"
 msgid "Duplicate pattern"
 msgstr "复制区块样板"
 
+#: wp-includes/build/scripts/core-fields/wp_block/description/field.php:13
+#: wp-includes/build/scripts/core-fields/wp_template/description/field.php:13
+msgid "(no description)"
+msgstr "（无说明）"
+
 #. translators: 1: Menu label, 2: Submenu label.
 #: wp-includes/script-loader.php:3935
 msgid "%1$s > %2$s"
@@ -5549,11 +5720,6 @@ msgstr "下载文件"
 msgid "The category description, in human readable format."
 msgstr "采用人类可读的格式的分类描述。"
 
-#: wp-includes/rest-api/endpoints/class-wp-rest-posts-controller.php:3158
-#: wp-includes/rest-api/endpoints/class-wp-rest-users-controller.php:1670
-msgid "Array of column names to be searched."
-msgstr "需要搜索的栏位名称组。"
-
 #: wp-includes/user.php:3525
 msgid "https://wordpress.org/documentation/article/reset-your-password/"
 msgstr "https://wordpress.org/documentation/article/reset-your-password/"
@@ -5592,6 +5758,11 @@ msgstr "可以使用该样板的区块类型。"
 #: wp-includes/rest-api/endpoints/class-wp-rest-block-patterns-controller.php:278
 msgid "An array of template types where the pattern fits."
 msgstr "适合该样板的一组模板类型。"
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-posts-controller.php:3158
+#: wp-includes/rest-api/endpoints/class-wp-rest-users-controller.php:1670
+msgid "Array of column names to be searched."
+msgstr "需要搜索的列名称组。"
 
 #. translators: %s: A list of placeholders found to be a problem.
 #: wp-includes/class-wpdb.php:1691
@@ -8173,7 +8344,7 @@ msgstr "文章"
 #: wp-includes/blocks/column/block.json
 msgctxt "block description"
 msgid "A single column within a columns block."
-msgstr "多栏区块中的一栏。"
+msgstr "多列区块中的单个列。"
 
 #: wp-includes/blocks/buttons/block.json
 msgctxt "block description"
@@ -8237,6 +8408,30 @@ msgstr "在前面显示"
 msgid "Page on front"
 msgstr "前一页"
 
+#: wp-includes/js/dist/block-editor.js:89939
+#: wp-includes/js/dist/block-editor.js:127088
+#: wp-includes/js/dist/block-editor.js:127872
+#: wp-includes/js/dist/block-editor.js:127941
+#: wp-includes/js/dist/core-data.js:21562
+#: wp-includes/js/dist/edit-site.js:59641 wp-includes/js/dist/editor.js:2601
+#: wp-includes/js/dist/editor.js:55680 wp-includes/js/dist/editor.js:72203
+#: wp-includes/js/dist/editor.js:84823 wp-includes/js/dist/media-utils.js:48035
+#: wp-admin/includes/class-wp-screen.php:1265 wp-admin/includes/theme.php:351
+#: wp-admin/includes/theme.php:387 wp-admin/index.php:70
+msgid "Layout"
+msgstr "布局"
+
+#: wp-includes/js/dist/block-editor.js:98471
+#: wp-includes/js/dist/block-library.js:73073
+#: wp-includes/js/dist/block-library.js:94027 wp-admin/edit-form-blocks.php:275
+msgid "Type / to choose a block"
+msgstr "输入 / 来选择一个区块"
+
+#: wp-includes/post.php:325 wp-includes/js/dist/block-editor.js:105590
+#: wp-includes/js/dist/block-editor.js:110459
+msgid "Patterns list"
+msgstr "区块样板列表"
+
 #. translators: %s: taxonomy's singular name
 #. translators: Hidden accessibility text. %s: Link name.
 #. translators: Hidden accessibility text. %s: Attachment title.
@@ -8262,31 +8457,7 @@ msgstr "前一页"
 #: wp-admin/includes/class-wp-ms-themes-list-table.php:555
 #: wp-admin/includes/class-wp-ms-users-list-table.php:250
 msgid "Select %s"
-msgstr "选择%s"
-
-#: wp-includes/js/dist/block-editor.js:89939
-#: wp-includes/js/dist/block-editor.js:127088
-#: wp-includes/js/dist/block-editor.js:127872
-#: wp-includes/js/dist/block-editor.js:127941
-#: wp-includes/js/dist/core-data.js:21562
-#: wp-includes/js/dist/edit-site.js:59641 wp-includes/js/dist/editor.js:2601
-#: wp-includes/js/dist/editor.js:55680 wp-includes/js/dist/editor.js:72203
-#: wp-includes/js/dist/editor.js:84823 wp-includes/js/dist/media-utils.js:48035
-#: wp-admin/includes/class-wp-screen.php:1265 wp-admin/includes/theme.php:351
-#: wp-admin/includes/theme.php:387 wp-admin/index.php:70
-msgid "Layout"
-msgstr "布局"
-
-#: wp-includes/js/dist/block-editor.js:98471
-#: wp-includes/js/dist/block-library.js:73073
-#: wp-includes/js/dist/block-library.js:94027 wp-admin/edit-form-blocks.php:275
-msgid "Type / to choose a block"
-msgstr "输入 / 来选择一个区块"
-
-#: wp-includes/post.php:325 wp-includes/js/dist/block-editor.js:105590
-#: wp-includes/js/dist/block-editor.js:110459
-msgid "Patterns list"
-msgstr "区块样板列表"
+msgstr "选择 %s"
 
 #: wp-includes/rest-api/endpoints/class-wp-rest-widgets-controller.php:864
 msgid "Unencoded instance settings, if supported."
@@ -11366,16 +11537,6 @@ msgstr "未能将项目分类法加入数据库。"
 msgid "<a href=\"%1$s\" %2$s>Learn how to describe the purpose of the image%3$s</a>. Leave empty if the image is purely decorative."
 msgstr "<a href=\"%1$s\" %2$s>描述此图片的用途 %3$s</a>。如此图片仅作装饰用，请留空。"
 
-#. translators: %s: Plugin name.
-#: wp-includes/class-wp-recovery-mode-email-service.php:280
-msgid "In this case, WordPress caught an error with one of your plugins, %s."
-msgstr "这次，WordPress 发现了您的插件造成的错误：%s。"
-
-#. translators: %s: Theme name.
-#: wp-includes/class-wp-recovery-mode-email-service.php:286
-msgid "In this case, WordPress caught an error with your theme, %s."
-msgstr "这次，WordPress 发现了您的主题造成的错误：%s。"
-
 #. translators: Do not translate LINK, EXPIRES, CAUSE, DETAILS, SITEURL,
 #. PAGEURL, SUPPORT. DEBUG: those are placeholders.
 #: wp-includes/class-wp-recovery-mode-email-service.php:153
@@ -11417,6 +11578,16 @@ msgstr ""
 "###DEBUG###\n"
 "\n"
 "###DETAILS###"
+
+#. translators: %s: Plugin name.
+#: wp-includes/class-wp-recovery-mode-email-service.php:280
+msgid "In this case, WordPress caught an error with one of your plugins, %s."
+msgstr "这次，WordPress 发现了您的插件造成的错误：%s。"
+
+#. translators: %s: Theme name.
+#: wp-includes/class-wp-recovery-mode-email-service.php:286
+msgid "In this case, WordPress caught an error with your theme, %s."
+msgstr "这次，WordPress 发现了您的主题造成的错误：%s。"
 
 #: wp-includes/class-wp-recovery-mode-email-service.php:141
 msgid "Please contact your host for assistance with investigating this issue further."
@@ -15488,6 +15659,10 @@ msgstr "确保结果集排除指定父 ID 的评论。"
 msgid "Limit result set to comments assigned to specific post IDs."
 msgstr "将结果集限制为关联到指定文章 ID 的评论。"
 
+#: wp-includes/rest-api/endpoints/class-wp-rest-comments-controller.php:2264
+msgid "Limit result set to comments assigned one or more statuses. Requires authorization."
+msgstr "将结果集限制为符合一个或多个特定状态的评论。需要授权。"
+
 #: wp-includes/rest-api/endpoints/class-wp-rest-comments-controller.php:2124
 msgid "Avatar URLs for the comment author."
 msgstr "评论者的头像网址。"
@@ -16866,7 +17041,7 @@ msgstr "<strong>错误：</strong>为用户名 %s 指定的密码不正确。"
 
 #: wp-includes/user.php:2398
 msgid "Nicename may not be longer than 50 characters."
-msgstr "昵称不能长于 50 个字符。"
+msgstr "友好名称不能长于 50 个字符。"
 
 #: wp-includes/class-wp-taxonomy.php:634
 msgid "Tags list navigation"
@@ -17897,6 +18072,40 @@ msgstr "自定义链接"
 msgid "Detach"
 msgstr "分离"
 
+#. translators: Do not translate USERNAME, SITE_NAME, BLOG_URL, PASSWORD: those
+#. are placeholders.
+#: wp-includes/ms-functions.php:1692 wp-admin/includes/schema.php:1297
+msgid ""
+"Howdy USERNAME,\n"
+"\n"
+"Your new SITE_NAME site has been successfully set up at:\n"
+"BLOG_URL\n"
+"\n"
+"You can log in to the administrator account with the following information:\n"
+"\n"
+"Username: USERNAME\n"
+"Password: PASSWORD\n"
+"Log in here: BLOG_URLwp-login.php\n"
+"\n"
+"We hope you enjoy your new site. Thanks!\n"
+"\n"
+"--The Team @ SITE_NAME"
+msgstr ""
+"您好，USERNAME：\n"
+"\n"
+"您的新站点 SITE_NAME 已经被成功建立：\n"
+"BLOG_URL\n"
+"\n"
+"您可以使用以下凭据登录管理员账户：\n"
+"\n"
+"用户名：USERNAME\n"
+"密码：PASSWORD\n"
+"在此登录：BLOG_URLwp-login.php\n"
+"\n"
+"我们希望您享受您的新站点，谢谢！\n"
+"\n"
+"——SITE_NAME 团队"
+
 #. translators: Do not translate USERNAME, PASSWORD, LOGINLINK, SITE_NAME:
 #. those are placeholders.
 #: wp-includes/ms-functions.php:2422
@@ -17940,40 +18149,6 @@ msgstr "<strong>无法找到站点 %1$s。</strong>在数据库 %3$s 中搜索�
 #: wp-includes/post.php:1870 wp-includes/post.php:1871
 msgid "Post type names must be between 1 and 20 characters in length."
 msgstr "文章类型名的长度必须在 1 至 20 个字符间。"
-
-#. translators: Do not translate USERNAME, SITE_NAME, BLOG_URL, PASSWORD: those
-#. are placeholders.
-#: wp-includes/ms-functions.php:1692 wp-admin/includes/schema.php:1297
-msgid ""
-"Howdy USERNAME,\n"
-"\n"
-"Your new SITE_NAME site has been successfully set up at:\n"
-"BLOG_URL\n"
-"\n"
-"You can log in to the administrator account with the following information:\n"
-"\n"
-"Username: USERNAME\n"
-"Password: PASSWORD\n"
-"Log in here: BLOG_URLwp-login.php\n"
-"\n"
-"We hope you enjoy your new site. Thanks!\n"
-"\n"
-"--The Team @ SITE_NAME"
-msgstr ""
-"您好，USERNAME：\n"
-"\n"
-"您的新站点 SITE_NAME 已经被成功建立：\n"
-"BLOG_URL\n"
-"\n"
-"您可以使用以下凭据登录管理员账户：\n"
-"\n"
-"用户名：USERNAME\n"
-"密码：PASSWORD\n"
-"在此登录：BLOG_URLwp-login.php\n"
-"\n"
-"我们希望您享受您的新站点，谢谢！\n"
-"\n"
-"——SITE_NAME 团队"
 
 #. translators: Revision date format, see
 #. https://www.php.net/manual/datetime.format.php
@@ -19439,10 +19614,6 @@ msgstr "插入图片"
 msgid "Keywords"
 msgstr "关键字"
 
-#: wp-includes/class-wp-editor.php:1352
-msgid "Column group"
-msgstr "栏目组合"
-
 #: wp-login.php:413 wp-admin/includes/class-wp-users-list-table.php:318
 msgid "Change"
 msgstr "更改"
@@ -19488,6 +19659,10 @@ msgstr "批注"
 #: wp-includes/class-wp-editor.php:1370
 msgid "Paste is now in plain text mode. Contents will now be pasted as plain text until you turn this option off."
 msgstr "粘贴现已处于纯文本模式。在关闭此选项之前，内容将以纯文本形式粘贴。"
+
+#: wp-includes/class-wp-editor.php:1352
+msgid "Column group"
+msgstr "列组"
 
 #: wp-includes/general-template.php:5321
 msgctxt "admin color scheme"
@@ -20770,11 +20945,6 @@ msgstr "创建配置文件"
 msgid "You can create a %s file through a web interface, but this doesn't work for all server setups. The safest way is to manually create the file."
 msgstr "您可以通过网页界面创建 %s 文件，但这并不适合所有的服务器设置。最安全的方法是手动创建该文件。"
 
-#. translators: 1: Link to new site, 2: Login URL, 3: Username.
-#: wp-signup.php:570
-msgid "%1$s is your new site. <a href=\"%2$s\">Log in</a> as &#8220;%3$s&#8221; using your existing password."
-msgstr "%1$s 是您的新站点。使用您现有的密码来作为 %3$s<a href=\"%2$s\">登录</a>。"
-
 #. translators: 1: Login URL, 2: Username, 3: User email address, 4: Lost
 #. password URL.
 #: wp-activate.php:156
@@ -20786,6 +20956,11 @@ msgstr "您的账户已激活。请使用您选择的用户名（%2$s）和 %3$s
 #: wp-activate.php:167
 msgid "Your site at %1$s is active. You may now log in to your site using your chosen username of &#8220;%2$s&#8221;. Please check your email inbox at %3$s for your password and login instructions. If you do not receive an email, please check your junk or spam folder. If you still do not receive an email within an hour, you can <a href=\"%4$s\">reset your password</a>."
 msgstr "您在 %1$s 的站点已激活。请使用您选择的用户名 %2$s 和 %3$s 邮箱中收到的密码来登录您的站点。如果您找不到我们发送的邮件，请检查「垃圾邮件」文件夹。如果您一小时之后仍不能收到邮件，请考虑<a href=\"%4$s\">重置您的密码</a>。"
+
+#. translators: 1: Link to new site, 2: Login URL, 3: Username.
+#: wp-signup.php:570
+msgid "%1$s is your new site. <a href=\"%2$s\">Log in</a> as &#8220;%3$s&#8221; using your existing password."
+msgstr "%1$s 是您的新站点。使用您现有的密码来作为 %3$s<a href=\"%2$s\">登录</a>。"
 
 #. translators: %s: Database repair URL.
 #: wp-includes/functions.php:1884
@@ -21977,6 +22152,35 @@ msgstr "评论者名称和电邮是必填的。"
 msgid "Invalid comment ID."
 msgstr "评论 ID 无效。"
 
+#: wp-includes/class-wp-xmlrpc-server.php:1546
+#: wp-includes/class-wp-xmlrpc-server.php:1849
+#: wp-includes/class-wp-xmlrpc-server.php:1931
+#: wp-includes/class-wp-xmlrpc-server.php:2038
+#: wp-includes/class-wp-xmlrpc-server.php:3121
+#: wp-includes/class-wp-xmlrpc-server.php:3820
+#: wp-includes/class-wp-xmlrpc-server.php:4107
+#: wp-includes/class-wp-xmlrpc-server.php:4111
+#: wp-includes/class-wp-xmlrpc-server.php:4272
+#: wp-includes/class-wp-xmlrpc-server.php:4890
+#: wp-includes/class-wp-xmlrpc-server.php:4964
+#: wp-includes/class-wp-xmlrpc-server.php:4968
+#: wp-includes/class-wp-xmlrpc-server.php:4973
+#: wp-includes/class-wp-xmlrpc-server.php:5157
+#: wp-includes/class-wp-xmlrpc-server.php:5964
+#: wp-includes/class-wp-xmlrpc-server.php:6307
+#: wp-includes/class-wp-xmlrpc-server.php:6896
+#: wp-includes/class-wp-xmlrpc-server.php:6954
+#: wp-includes/class-wp-xmlrpc-server.php:7079 wp-includes/comment.php:2999
+#: wp-includes/post.php:4889 wp-includes/post.php:5580
+#: wp-includes/rest-api/endpoints/class-wp-rest-comments-controller.php:463
+#: wp-includes/rest-api/endpoints/class-wp-rest-comments-controller.php:1302
+#: wp-includes/rest-api/endpoints/class-wp-rest-menu-items-controller.php:444
+#: wp-includes/rest-api/endpoints/class-wp-rest-posts-controller.php:555
+#: wp-includes/rest-api/endpoints/class-wp-rest-terms-controller.php:205
+#: wp-includes/revision.php:366 wp-admin/includes/comment.php:259
+msgid "Invalid post ID."
+msgstr "文章 ID 无效。"
+
 #. translators: 1: File name, 2: Error message.
 #: wp-includes/class-wp-xmlrpc-server.php:6700
 msgid "Could not write file %1$s (%2$s)."
@@ -22013,35 +22217,6 @@ msgstr "从 %1$s 到 %2$s 的 pingback 注册成功。保持 Web 交流畅通 :-
 #: wp-includes/class-wp-xmlrpc-server.php:7400
 msgid "The specified target URL does not exist."
 msgstr "指定的目标 URL 不存在。"
-
-#: wp-includes/class-wp-xmlrpc-server.php:1546
-#: wp-includes/class-wp-xmlrpc-server.php:1849
-#: wp-includes/class-wp-xmlrpc-server.php:1931
-#: wp-includes/class-wp-xmlrpc-server.php:2038
-#: wp-includes/class-wp-xmlrpc-server.php:3121
-#: wp-includes/class-wp-xmlrpc-server.php:3820
-#: wp-includes/class-wp-xmlrpc-server.php:4107
-#: wp-includes/class-wp-xmlrpc-server.php:4111
-#: wp-includes/class-wp-xmlrpc-server.php:4272
-#: wp-includes/class-wp-xmlrpc-server.php:4890
-#: wp-includes/class-wp-xmlrpc-server.php:4964
-#: wp-includes/class-wp-xmlrpc-server.php:4968
-#: wp-includes/class-wp-xmlrpc-server.php:4973
-#: wp-includes/class-wp-xmlrpc-server.php:5157
-#: wp-includes/class-wp-xmlrpc-server.php:5964
-#: wp-includes/class-wp-xmlrpc-server.php:6307
-#: wp-includes/class-wp-xmlrpc-server.php:6896
-#: wp-includes/class-wp-xmlrpc-server.php:6954
-#: wp-includes/class-wp-xmlrpc-server.php:7079 wp-includes/comment.php:2999
-#: wp-includes/post.php:4889 wp-includes/post.php:5580
-#: wp-includes/rest-api/endpoints/class-wp-rest-comments-controller.php:463
-#: wp-includes/rest-api/endpoints/class-wp-rest-comments-controller.php:1302
-#: wp-includes/rest-api/endpoints/class-wp-rest-menu-items-controller.php:444
-#: wp-includes/rest-api/endpoints/class-wp-rest-posts-controller.php:555
-#: wp-includes/rest-api/endpoints/class-wp-rest-terms-controller.php:205
-#: wp-includes/revision.php:366 wp-admin/includes/comment.php:259
-msgid "Invalid post ID."
-msgstr "文章 ID 无效。"
 
 #: wp-includes/load.php:208
 msgid "Your PHP installation appears to be missing the MySQL extension which is required by WordPress."

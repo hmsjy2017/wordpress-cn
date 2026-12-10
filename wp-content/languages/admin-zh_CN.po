@@ -2,7 +2,7 @@
 # This file is distributed under the same license as the WordPress - 7.2.x - Development - Administration package.
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-08-19 14:27:41+0000\n"
+"PO-Revision-Date: 2026-12-10 13:59:59+0000\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -36,6 +36,209 @@ msgstr "1"
 msgctxt "default GMT offset or timezone string"
 msgid "0"
 msgstr "Asia/Shanghai"
+
+#: wp-admin/about.php:156
+msgid "In this release, high impact changes include clearer keyboard focus in Windows High Contrast mode, improved keyboard navigation in the admin toolbar, and an option to turn off metabox rearranging to prevent accidental changes on touch devices. Ipsum ships with clear focus indicators, descriptive screen reader links, and transitions that respect reduced-motion preferences."
+msgstr "在此次发行的版本中，影响重大的变更包括 Windows 高对比度模式下更清晰的键盘焦点，管理工具条上改进的键盘导航，以及关闭元数据框重排的选项以避免在触摸设备的误触造成意外变化。Ipsum 自带清晰的焦点指示器，描述性的屏幕阅读器链接，以及能够尊重“减少动态效果”偏好的过渡动画。"
+
+#: wp-admin/about.php:147
+msgid "The admin feels faster in WordPress 7.2. Scripts and stylesheets now load individually instead of in large combined files, so browsers cache them better, and WordPress prefetches the screen you&#8217;re likely to open next. Image resizing, compression, and conversion in the browser now extend to the Media Library, easing the load on your server during uploads."
+msgstr "在 WordPress 中，管理界面变得更快了。脚本与样式表现在独立加载而不再是一个大的整合文件，因此浏览器可以更好地缓存它们，并且 WordPress 预读取您可能将会打开的下一个屏幕。浏览器上的图片缩放、压缩以及转换现在已经扩展到媒体库，以此减轻您的服务器在上传时候的负担。"
+
+#: wp-admin/about.php:131
+msgid "WordPress 7.2 replaces the legacy Dashicons in the admin bar and sidebar with updated icons from the WordPress icon library. The dashboard now matches the icons you see in the editor, offering a more consistent, performant, and accessible experience."
+msgstr "WordPress 7.2 用 WordPress 图标库中的新版图标替换了后台工具栏和侧边栏沿用的旧版 Dashicons 图标。仪表盘现在与编辑器中的图标保持一致，带来更统一、更高效、更易用的体验。"
+
+#: wp-admin/about.php:130
+msgid "One icon set, everywhere."
+msgstr "一套图标，各处一致。"
+
+#: wp-admin/about.php:128
+msgid "Modern icons in admin"
+msgstr "管理页面的现代图标"
+
+#: wp-admin/about.php:111
+msgid "Emoji reactions are now available in Notes. Acknowledge feedback, agree with a note, or celebrate a finished draft without writing a reply. Hover a reaction to see who left it, or click it to add your own."
+msgstr "批注现已支持表情回应。无需撰写回复，即可表示已收到反馈、赞同某条批注，或为完成一份草稿而庆祝。将鼠标悬停在某个回应上可查看是谁留下的回应，或者点击添加您自己的回应。"
+
+#: wp-admin/about.php:110
+msgid "Say it with an emoji."
+msgstr "用 Emoji 表达想法。"
+
+#: wp-admin/about.php:108
+msgid "React on notes"
+msgstr "批注上的回应"
+
+#: wp-admin/about.php:101
+msgid "WordPress 7.2 adds a /random/ address to every site. Visit it and you land on a randomly chosen post, giving readers a playful way to explore your archive and rediscover writing that deserves a second look."
+msgstr "WordPress 7.2 为每个站点添加了 /random/ 地址。访问该地址，您将被带往一篇随机文章，让读者以一种轻松有趣的方式探索您的归档，并重新发现那些值得再读一次的文字。"
+
+#: wp-admin/about.php:100
+msgid "One link, a different post every time."
+msgstr "同一个链接，每次打开都是不同的文章。"
+
+#: wp-admin/about.php:98
+msgid "Discover posts differently"
+msgstr "换个方式发现文章"
+
+#: wp-admin/about.php:81
+msgid "WordPress 7.2 introduces Ipsum, a minimal default theme built around blogging so your writing is the main focus. It starts simple on purpose, with various patterns to match how you want your content to shine and style variations that change the whole look in a click."
+msgstr "WordPress 7.2 引入了 Ipsum，一款围绕博客写作打造的极简默认主题，让你的文字成为主角。它刻意从简起步，提供多种区块样板以达成您所期望的内容呈现，并提供一键改变整体外观的样式变体。"
+
+#: wp-admin/about.php:80
+msgid "A blank canvas, until real words arrive."
+msgstr "一片空白画布，静候真正的文字到来。"
+
+#: wp-admin/about.php:78
+msgid "Introducing Ipsum, the next default theme"
+msgstr "隆重推出 Ipsum——下一款默认主题"
+
+#: wp-admin/about.php:72
+msgid "WordPress 7.2 gives your words a fresh place to start. Ipsum, the new default theme, is a minimal blank canvas for blogging that&#8217;s ready to make your own. Text shadows and form styling in Global Styles add new ways to shape how your site looks, all without writing custom CSS. A new /random/ address invites readers to rediscover your archive, Notes now support emoji reactions, and refreshed icons in the admin bring more visual consistency across WordPress."
+msgstr "WordPress 7.2 为您的文字提供全新的起点。Ipsum——新的默认主题——是一块极简的博客空白画布，随时可由您亲手塑造。全局样式中的文字阴影和表单样式，为塑造站点外观带来了新的方法，所有这些都无需编写自定义 CSS。全新的 /random/ 地址邀请读者重新发现您的存档。批注现已支持表情回应。管理界面的图标全面更新，让 WordPress 各处的视觉更加一致。"
+
+#. translators: 1: Documentation URL, 2: local
+#: wp-admin/user-edit.php:908
+msgid "If this is a local website, you can <a href=\"%1$s\">set the environment type</a> as %2$s to enable application passwords."
+msgstr "如果这是一个部署在本地的网站，您可 <a href=\"%1$s\">设置环境类型</a> 为 %2$s 以启用应用程序密码功能。"
+
+#: wp-admin/update-core.php:1171
+msgid "The unchecked translation updates will remain available until you select them."
+msgstr "未选取的翻译更新将保持可用状态，直到您选取它们。"
+
+#: wp-admin/update-core.php:1072
+msgid "<strong>Translations</strong> &mdash; Translation updates are selected for installation by default. Leave any translation updates unchecked if you want to install them later, then <strong>click the &#8220;Update Translations&#8221;</strong> button. Translation updates you leave unchecked will remain available until you select them."
+msgstr "<strong>翻译</strong> &mdash; 默认会选取所有翻译更新以进行安装。请不要选取那些您希望稍后再安装的翻译更新，然后再<strong>点击&#8220;更新翻译&#8221;</strong>按钮。未选取的翻译更新将保持可用状态，直到您选取它们为止。"
+
+#: wp-admin/update-core.php:883
+msgid "This translation update will remain available until you select it."
+msgstr "该翻译更新将保持可用状态，直到您选取它。"
+
+#. translators: 1: Language name or locale, 2: Version number.
+#: wp-admin/update-core.php:876
+msgid "%1$s translation is available for version %2$s."
+msgstr "现已提供适用于 %2$s 版本的 %1$s 翻译。"
+
+#. translators: 1: Project name, 2: Language name or locale.
+#: wp-admin/update-core.php:863
+msgid "Select the translation update for %1$s in %2$s"
+msgstr "选取 %1$s 的 %2$s 翻译更新"
+
+#: wp-admin/update-core.php:840
+msgid "Translation updates you leave unchecked will remain available until you select them."
+msgstr "未选取的翻译更新将保持可用状态，直到您选取它们为止。"
+
+#: wp-admin/update-core.php:839
+msgid "The following translation updates are available. Leave any translation updates unchecked if you want to install them later, then click &#8220;Update Translations&#8221;."
+msgstr "现已提供以下翻译更新。请不要选取那些您希望稍后再安装的翻译更新，然后再点击 &#8220;更新翻译&#8221;。"
+
+#: wp-admin/options-permalink.php:480
+msgid "Random base"
+msgstr "随机前置词"
+
+#: wp-admin/options-general.php:89 wp-admin/network/settings.php:178
+msgctxt "admin email change"
+msgid "Cancel request"
+msgstr "取消请求"
+
+#: wp-admin/options-general.php:75
+msgid "Administration email updated."
+msgstr "管理员电子邮件地址已更新。"
+
+#: wp-admin/options-connectors.php:24
+msgid "The Connectors page requires build files. Please build WordPress and try again."
+msgstr "连接器页面需要构建文件。请构建 WordPress 后重试。"
+
+#. translators: 1: Icon name, 2: Admin menu item slug.
+#: wp-admin/menu-header.php:158
+msgid "The icon \"%1$s\" of the admin menu item \"%2$s\" is not registered."
+msgstr "管理员菜单项“%2$s”所使用的图标“%1$s”未注册。"
+
+#: wp-admin/install.php:164
+msgid "You can leave both password fields empty and one will be auto-generated for you."
+msgstr "您可以将两个密码字段留空，系统将自动为您生成密码。"
+
+#. translators: %s: URL to the Site Health screen.
+#: wp-admin/includes/update.php:1355
+msgid "<a href=\"%s\">Learn more in Site Health</a>."
+msgstr "<a href=\"%s\">在站点健康中了解更多</a>。"
+
+#: wp-admin/includes/update.php:1348
+msgid "Automatic update will not run because this site appears to be under version control."
+msgstr "该站点似乎处于版本控制系统的管理下，因此不会执行自动更新。"
+
+#: wp-admin/includes/update.php:1346
+msgid "Automatic update will not run because WordPress needs FTP credentials to update files."
+msgstr "WordPress 需要 FTP 凭据才能更新文件，因此不会执行自动更新。"
+
+#. translators: Hidden accessibility text.
+#: wp-admin/includes/theme.php:830 wp-admin/theme-install.php:486
+#: wp-admin/themes.php:1073
+msgctxt "theme"
+msgid "Next"
+msgstr "下一个"
+
+#. translators: Hidden accessibility text.
+#: wp-admin/includes/theme.php:824 wp-admin/theme-install.php:480
+#: wp-admin/themes.php:1067
+msgctxt "theme"
+msgid "Previous"
+msgstr "上一个"
+
+#: wp-admin/includes/privacy-tools.php:604
+msgid "Invalid request status when sending personal data export email."
+msgstr "在发送个人数据导出电子邮件时，请求的状态无效。"
+
+#: wp-admin/includes/dashboard.php:1371
+msgid "The WordPress Events and News feeds require JavaScript."
+msgstr "WordPress 活动及新闻订阅源需要启用 JavaScript。"
+
+#: wp-admin/includes/dashboard.php:662
+msgid "There are no recent drafts."
+msgstr "暂无近期草稿。"
+
+#: wp-admin/includes/class-wp-site-health.php:1916
+msgid "Open registration with a privileged default role"
+msgstr "开放注册，且默认角色为特权角色"
+
+#: wp-admin/includes/class-wp-site-health.php:1904
+msgid "New users are not given a privileged role"
+msgstr "新用户将不会给予特权角色"
+
+#: wp-admin/includes/class-wp-screen.php:1184
+msgid "Allow screen elements to be rearranged"
+msgstr "允许屏幕元素重排"
+
+#: wp-admin/includes/class-wp-screen.php:1147
+msgid "Use the setting below to control whether screen elements can be rearranged."
+msgstr "可通过下方的设置控制是否允许屏幕元素重排。"
+
+#: wp-admin/includes/class-wp-plugins-list-table.php:1647
+#: wp-admin/includes/class-wp-plugins-list-table.php:1655
+msgid "Note: This plugin cannot be deleted until the plugins that require it are deleted."
+msgstr "注意：只有依赖此插件的其他插件删除后，才可以删除此插件。"
+
+#: wp-admin/includes/class-wp-plugins-list-table.php:1645
+#: wp-admin/includes/class-wp-plugins-list-table.php:1653
+msgid "Note: This plugin cannot be deactivated until the plugins that require it are deactivated."
+msgstr "注意：只有依赖此插件的其他插件停用后，才可以停用此插件。"
+
+#. translators: %s: Error message.
+#: wp-admin/includes/class-wp-automatic-updater.php:1962
+msgid "The loopback request to check for fatal errors failed: %s"
+msgstr "用于检测致命错误的回环请求失败：%s"
+
+#: wp-admin/font-library.php:25
+msgid "The Font Library requires build files. Please build WordPress and try again."
+msgstr "字体库需要构建文件。请构建 WordPress 后重试。"
+
+#: wp-admin/includes/comment.php:277 wp-admin/includes/comment.php:301
+msgid "Sorry, you are not allowed to move this comment to that post."
+msgstr "抱歉，您不能将此评论移动到那一个文章。"
+
+#: wp-admin/includes/comment.php:94
+msgid "The comment type cannot be changed."
+msgstr "评论类型无法更改。"
 
 #: wp-admin/users.php:772
 msgid "Users could not be deleted because no user was selected for content reassignment."
@@ -231,6 +434,10 @@ msgstr "在此界面上，您可以更新到最新版本的 WordPress，还可�
 msgid "Compatibility with WordPress %s: Not tested"
 msgstr "未测试与 WordPress %s 的兼容性"
 
+#: wp-admin/options-connectors.php:23
+msgid "The Connectors are not available."
+msgstr "连接器不可用。"
+
 #: wp-admin/nav-menus.php:1236
 msgid "an unknown menu"
 msgstr "一个未知菜单"
@@ -341,6 +548,10 @@ msgstr "操作码缓存"
 msgctxt "Font Library admin page title"
 msgid "Fonts"
 msgstr "字体"
+
+#: wp-admin/font-library.php:24
+msgid "The Font Library is not available."
+msgstr "字体库不可用。"
 
 #: wp-admin/theme-editor.php:257
 msgid "It is likely that this unminified stylesheet will not be served to visitors."
@@ -1118,7 +1329,7 @@ msgstr "站点编辑器需要 JavaScript。请在您的浏览器设置中启用 
 
 #: wp-admin/options-permalink.php:242
 msgid "https://wordpress.org/documentation/article/customize-permalinks/"
-msgstr "https://cn.wordpress.org/documentation/article/customize-permalinks/"
+msgstr "https://wordpress.org/documentation/article/customize-permalinks/"
 
 #. translators: %s: Site tagline example.
 #: wp-admin/options-general.php:123
@@ -3993,7 +4204,7 @@ msgstr "当前这个本地化版本包含了翻译及其他本地化修正。"
 #: wp-admin/includes/dashboard.php:2047
 msgid "Take a look at the <strong>%1$d item</strong> on the <a href=\"%2$s\">Site Health screen</a>."
 msgid_plural "Take a look at the <strong>%1$d items</strong> on the <a href=\"%2$s\">Site Health screen</a>."
-msgstr[0] "看看<a href=\"%2$s\">站点健康界面</a>上的<strong>%1$d 个项目</strong>。"
+msgstr[0] "看看<a href=\"%2$s\">站点健康界面</a>上的<strong> %1$d 个项目</strong>。"
 
 #: wp-admin/includes/dashboard.php:2037
 msgid "Your site&#8217;s health is looking good, but there are still some things you can do to improve its performance and security."
@@ -4240,7 +4451,7 @@ msgstr "<a href=\"https://wordpress.org/documentation/article/manage-plugins/\">
 
 #: wp-admin/index.php:132
 msgid "<a href=\"https://wordpress.org/documentation/article/dashboard-screen/\">Documentation on Dashboard</a>"
-msgstr "<a href=\"https://cn.wordpress.org/documentation/article/dashboard-screen/\">仪表盘文档</a>"
+msgstr "<a href=\"https://wordpress.org/documentation/article/dashboard-screen/\">仪表盘文档</a>"
 
 #: wp-admin/user-new.php:321
 msgid "<a href=\"https://wordpress.org/documentation/article/users-add-new-screen/\">Documentation on Adding New Users</a>"
@@ -7906,7 +8117,7 @@ msgstr "<strong>发布</strong>——您可以在「发布」区域设置文章�
 #. translators: %s: New email.
 #: wp-admin/user-edit.php:606
 msgid "There is a pending change of your email to %s."
-msgstr "您即将修改您的邮箱地址为 %s。"
+msgstr "将您的电子邮件地址修改为 %s 的请求正待确认。"
 
 #: wp-admin/user-edit.php:254
 msgid "Error while saving the new email address. Please try again."
@@ -7959,6 +8170,11 @@ msgstr "由 %2$s 制作的 %1$s"
 #: wp-admin/plugins.php:387
 msgid "%1$s by %2$s (will also <strong>delete its data</strong>)"
 msgstr "由 %2$s 制作的 %1$s（<strong>其数据也将被一并删除</strong>）"
+
+#. translators: %s: New administration email address.
+#: wp-admin/options-general.php:305
+msgid "There is a pending change of the administration email to %s."
+msgstr "将管理员电子邮件地址修改为 %s 的请求正待确认。"
 
 #: wp-admin/install.php:453
 msgid "WordPress has been installed. Thank you, and enjoy!"
@@ -10270,6 +10486,11 @@ msgstr "从左边栏中添加菜单项目。"
 msgid "Plugins extend and expand the functionality of WordPress. You may install plugins from the <a href=\"%s\">WordPress Plugin Directory</a> right on this page, or upload a plugin in .zip format by clicking the button above."
 msgstr "插件可以扩展 WordPress 的功能。您可以直接在本页面从 <a href=\"%s\">WordPress 插件目录</a>安装插件，或者通过点击顶部的按钮上传 .zip 格式的插件文件。"
 
+#. Plugin URI of the plugin
+#: hello.php
+msgid "https://wordpress.org/plugins/hello-dolly/"
+msgstr "https://cn.wordpress.org/plugins/hello-dolly/"
+
 #: wp-admin/includes/class-theme-upgrader.php:81
 msgid "The theme contains no files."
 msgstr "这个主题不包含文件。"
@@ -11112,6 +11333,11 @@ msgstr "作者「%s」"
 msgid "Add Comment"
 msgstr "添加评论"
 
+#. Author URI of the plugin
+#: hello.php
+msgid "https://ma.tt/"
+msgstr "https://ma.tt/"
+
 #. Description of the plugin
 #: hello.php
 msgid "This is not just a plugin, it symbolizes the hope and enthusiasm of an entire generation summed up in two words sung most famously by Louis Armstrong: Hello, Dolly. When activated you will randomly see a lyric from <cite>Hello, Dolly</cite> in the upper right of your admin screen on every page."
@@ -11207,6 +11433,11 @@ msgstr "您正尝试访问「%1$s」的仪表盘，但您目前没有该站点�
 #: wp-admin/includes/ms.php:316
 msgid "MB (Leave blank for network default)"
 msgstr "MB（留空则使用站点网络默认值）"
+
+#. translators: %s: New administration email address.
+#: wp-admin/options-general.php:95
+msgid "The administration email address has not been updated yet. Please check the inbox at %s for a confirmation email."
+msgstr "管理员电子邮件地址尚未更新。请检查 %s 的收件箱来获取确认邮件。"
 
 #. translators: New admin email address notification email subject. %s: Site
 #. title.
@@ -11745,6 +11976,11 @@ msgstr "点击<strong>编辑</strong>可在编辑器中编辑该文章。直接�
 #: wp-admin/user-new.php:286
 msgid "Because this is a multisite installation, you may add accounts that already exist on the Network by specifying a username or email, and defining a role. For more options, such as specifying a password, you have to be a Network Administrator and use the hover link under an existing user&#8217;s name to Edit the user profile under Network Admin > All Users."
 msgstr "由于当前多站点功能已经开启，您可以直接通过输入用户名或邮箱地址的方式将站点网络中的现有用户添加到站点中，然后为其指定用户角色。如需修改密码等其他信息，您需要拥有网络管理员的权限，访问「管理网络」>「所有用户」，然后将鼠标放置在用户名上方，点击出现的「编辑」链接。"
+
+#. translators: %s: Version number.
+#: wp-admin/about.php:67
+msgid "Welcome to WordPress %s"
+msgstr "欢迎使用 WordPress %s"
 
 #: wp-admin/about.php:284
 msgid "Go to Dashboard &rarr; Home"
@@ -13813,6 +14049,10 @@ msgstr "主题已删除。"
 #: wp-admin/theme-editor.php:292
 msgid "Select theme to edit:"
 msgstr "选择要编辑的主题："
+
+#: wp-admin/includes/menu.php:388
+msgid "The requested page does not exist."
+msgstr "请求的页面不存在。"
 
 #: wp-admin/theme-editor.php:22
 msgid "Edit Themes"

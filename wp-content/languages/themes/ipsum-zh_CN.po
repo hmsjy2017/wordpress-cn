@@ -2,7 +2,7 @@
 # This file is distributed under the same license as the Themes - Ipsum package.
 msgid ""
 msgstr ""
-"PO-Revision-Date: +0000\n"
+"PO-Revision-Date: 2026-12-09 21:01:08+0000\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -11,4 +11,37 @@ msgstr ""
 "Language: zh_CN\n"
 "Project-Id-Version: Themes - Ipsum\n"
 
+#: styles/colors/06-evening.json
+msgctxt "Style variation name"
+msgid "Evening"
+msgstr "夜晚"
 
+#: styles/colors/05-golden-hour.json
+msgctxt "Style variation name"
+msgid "Golden Hour"
+msgstr "金色时刻"
+
+#: styles/colors/04-high-noon.json
+msgctxt "Style variation name"
+msgid "High Noon"
+msgstr "正午"
+
+#: styles/colors/03-morning.json
+msgctxt "Style variation name"
+msgid "Morning"
+msgstr "清晨"
+
+#: styles/colors/02-sunrise.json
+msgctxt "Style variation name"
+msgid "Sunrise"
+msgstr "日出"
+
+#: styles/colors/01-blue-hour.json
+msgctxt "Style variation name"
+msgid "Blue Hour"
+msgstr "蓝调时刻"
+
+#: styles/colors/07-after-hours.json
+msgctxt "Style variation name"
+msgid "After Hours"
+msgstr "下班后"
