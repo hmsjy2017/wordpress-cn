@@ -2,7 +2,7 @@
 # This file is distributed under the same license as the Themes - Ipsum package.
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-09 21:01:08+0000\n"
+"PO-Revision-Date: 2026-12-10 20:50:53+0000\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -10,6 +10,18 @@ msgstr ""
 "X-Generator: GlotPress/4.1.0\n"
 "Language: zh_CN\n"
 "Project-Id-Version: Themes - Ipsum\n"
+
+#. Theme Name of the theme
+#: style.css
+#, gp-priority: high
+msgid "Ipsum"
+msgstr "Ipsum"
+
+#. Description of the theme
+#: style.css
+#, gp-priority: high
+msgid "Ipsum is a blank canvas built around the blogging experience, our proposal for what a default theme should be. Named after lorem ipsum, the placeholder that fills a page until real content arrives, it is composed enough to stand on its own and to be transformed the moment people start writing."
+msgstr "Ipsum 是一个以博客体验为核心打造的空白画布，我们心目中一个默认主题所应有的样子。命名的灵感来源于 lorem ipsum，那个在真正的内容到来之前页面上的占位符。它本身已足够完整，既能独立存在，也能在人们动笔书写的瞬间发生转化。"
 
 #: styles/colors/06-evening.json
 msgctxt "Style variation name"
@@ -45,3 +57,9 @@ msgstr "蓝调时刻"
 msgctxt "Style variation name"
 msgid "After Hours"
 msgstr "下班后"
+
+#. Author of the theme
+#: style.css
+#, gp-priority: low
+msgid "the WordPress team"
+msgstr "WordPress 团队"

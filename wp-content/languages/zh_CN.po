@@ -2,7 +2,7 @@
 # This file is distributed under the same license as the WordPress - 7.2.x - Development package.
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-10 15:58:09+0000\n"
+"PO-Revision-Date: 2026-12-10 20:58:21+0000\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -367,69 +367,1207 @@ msgstr "列的最大宽度。"
 msgid "The width of the column."
 msgstr "列的宽度。"
 
+#: wp-includes/rest-api/endpoints/class-wp-rest-posts-controller.php:2960
+msgid "The current user can set this page as the posts page."
+msgstr "当前用户可将此页面设为文章页。"
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-posts-controller.php:2954
+msgid "The current user can set this page as the homepage."
+msgstr "当前用户可将此页面设为首页。"
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-posts-controller.php:2947
+msgid "The current user can move this post to the trash."
+msgstr "当前用户可将此文章移至回收站。"
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-icons-controller.php:323
+msgid "Additional search terms for the icon."
+msgstr "图标的附加搜索词。"
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-entity-fields-controller.php:389
+msgid "The display format of the field."
+msgstr "该字段的显示格式。"
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-entity-fields-controller.php:385
+msgid "Whether the field is read only."
+msgstr "该字段是否为只读。"
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-entity-fields-controller.php:338
+msgid "Whether the field can be hidden."
+msgstr "该字段是否可隐藏。"
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-entity-fields-controller.php:334
+msgid "Whether the field is searchable."
+msgstr "该字段是否支持搜索。"
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-entity-fields-controller.php:330
+msgid "Whether the field is sortable."
+msgstr "该字段是否支持排序。"
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-entity-fields-controller.php:322
+msgid "The validation rules of the field."
+msgstr "该字段的验证规则。"
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-entity-fields-controller.php:318
+msgid "The control used to edit the field: the name of a control, or a control configuration."
+msgstr "用于编辑该字段的控件：控件的名称或控件配置。"
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-entity-fields-controller.php:314
+msgid "The placeholder of the field."
+msgstr "该字段的占位符。"
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-entity-fields-controller.php:310
+msgid "The description of the field."
+msgstr "该字段的描述。"
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-entity-fields-controller.php:302
+msgid "The label of the field."
+msgstr "该字段的标签。"
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-entity-fields-controller.php:288
+msgid "Who updated the field, in update order."
+msgstr "字段更新者，按更新顺序排列。"
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-entity-fields-controller.php:284
+msgid "Who registered the field."
+msgstr "字段注册者。"
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-entity-fields-controller.php:272
+msgid "The unique identifier of the field."
+msgstr "该字段的唯一标识符。"
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-entity-fields-controller.php:262
+msgid "The description of the option."
+msgstr "该选项的描述。"
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-entity-fields-controller.php:258
+msgid "The label of the option."
+msgstr "该选项的标签。"
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-entity-fields-controller.php:254
+msgid "The value of the option."
+msgstr "该选项的值。"
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-entity-fields-controller.php:219
+msgid "The ids of the fields the script module applies to."
+msgstr "脚本模块所适用字段的 ID。"
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-entity-fields-controller.php:202
+msgid "The fields registered for the entity, in registration order."
+msgstr "已为该实体注册的字段，按注册顺序排列。"
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-entity-fields-controller.php:95
+msgid "Sorry, you are not allowed to read the fields of this entity."
+msgstr "很抱歉，您无权读取此实体的字段。"
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-entity-actions-controller.php:270
+msgid "Whether the action can be performed on several items at once."
+msgstr "是否可以同时对多个项目执行此操作。"
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-entity-actions-controller.php:266
+msgid "Whether the action is a primary action."
+msgstr "该操作是否为主要操作。"
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-entity-actions-controller.php:262
+msgid "The label of the action."
+msgstr "该操作的标签。"
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-entity-actions-controller.php:256
+msgid "Who registered the action."
+msgstr "操作注册者。"
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-entity-actions-controller.php:248
+msgid "The unique identifier of the action."
+msgstr "该操作的唯一标识符。"
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-entity-actions-controller.php:213
+msgid "The ids of the actions the script module applies to."
+msgstr "脚本模块所适用操作的 ID。"
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-entity-actions-controller.php:209
+#: wp-includes/rest-api/endpoints/class-wp-rest-entity-fields-controller.php:215
+msgid "The id of the script module."
+msgstr "脚本模块的 ID。"
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-entity-actions-controller.php:196
+msgid "The actions registered for the entity, in registration order."
+msgstr "已为该实体注册的操作，按注册顺序排列。"
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-entity-actions-controller.php:95
+msgid "Sorry, you are not allowed to read the actions of this entity."
+msgstr "很抱歉，您无权读取此实体的操作。"
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-entity-fields-controller.php:347
+msgid "The filter configuration of the field, or false when the field cannot be filtered."
+msgstr "该字段的筛选器条件配置；若该字段无法进行筛选，则返回 false。"
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-entity-fields-controller.php:342
+msgid "The options to pick from when using the field as a filter."
+msgstr "将该字段用作筛选条件时的可选选项。"
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-entity-fields-controller.php:326
+msgid "Whether the field is disabled."
+msgstr "该字段是否已被停用。"
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-entity-fields-controller.php:306
+msgid "The header of the field. Defaults to the label."
+msgstr "该字段的标题。 默认与标签相同。"
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-entity-fields-controller.php:297
+msgid "The type of the field, one of the types DataViews provides a control for."
+msgstr "该字段的类型，需要是 DataViews 提供控件支持的类型之一。"
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-entity-actions-controller.php:296
+msgid "Where the focus goes when the modal of the action opens."
+msgstr "当该操作的模态窗打开时，焦点所在的位置。"
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-entity-actions-controller.php:291
+msgid "The size of the modal of the action."
+msgstr "该操作的模态窗的大小。"
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-entity-actions-controller.php:287
+msgid "Whether to hide the header of the modal of the action."
+msgstr "是否隐藏该操作的模态窗的标题。"
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-entity-actions-controller.php:283
+msgid "The header of the modal of the action."
+msgstr "该操作的模态窗的标题。"
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-entity-actions-controller.php:278
+msgid "The context the action is limited to, such as `list` for the lists of items. Without it, the action shows everywhere."
+msgstr "该操作所限定的上下文，例如项目列表所对应的 `list`。 若不指定，该操作将显示在所有位置。"
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-entity-actions-controller.php:274
+msgid "Whether the action is disabled."
+msgstr "是否停用该操作。"
+
+#. translators: %s: core
+#: wp-includes/rest-api/endpoints/class-wp-rest-entity-fields-controller.php:278
+msgid "Who registered and updated the field: %s, or the slug of a plugin or theme."
+msgstr "字段注册和更新者：%s，或插件或主题的别名。"
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-entity-actions-controller.php:252
+msgid "Who registered the action: `core`, or the slug of a plugin or theme."
+msgstr "操作注册者：`core`，或插件或主题的别名。"
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-entity-fields-controller.php:208
+msgid "The script modules providing the JavaScript parts of the fields, each with the ids of the fields it applies to."
+msgstr "为字段提供 JavaScript 代码部分的脚本模块，每个模块均包含其所适用字段的 ID。"
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-entity-actions-controller.php:202
+msgid "The script modules providing the JavaScript parts of the actions, each with the ids of the actions it applies to."
+msgstr "为操作提供 JavaScript 代码部分的脚本模块，每个模块均包含其所适用操作的 ID。"
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-comments-controller.php:842
+msgid "A reaction cannot be created with that status."
+msgstr "无法以该状态创建回应。"
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-comments-controller.php:1427
+msgid "A reaction cannot be removed from a resolved note."
+msgstr "无法从已解决的批注中移除回应。"
+
+#. translators: Hidden accessibility text.
+#: wp-includes/media-template.php:367
+msgctxt "media item"
+msgid "Next"
+msgstr "下一个"
+
+#. translators: Hidden accessibility text.
+#: wp-includes/media-template.php:366
+msgctxt "media item"
+msgid "Previous"
+msgstr "上一个"
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-attachments-controller.php:1850
+msgid "The ID of the attachment this attachment's chain of edits started from, or 0 if none is recorded."
+msgstr "此附件编辑链起始附件的 ID；若无记录，则为 0。"
+
 #: wp-includes/rest-api/endpoints/class-wp-rest-attachments-controller.php:536
 msgid "The url parameter cannot be combined with an uploaded file."
 msgstr "url 参数不能与已上传的文件同时使用。"
+
+#: wp-includes/option.php:2961
+msgid "The ID of the page that should be displayed as the privacy policy page"
+msgstr "应作为隐私政策页面显示的页面 ID"
+
+#: wp-includes/icons.php:108
+msgid "Icon collection used by the WordPress admin interface."
+msgstr "WordPress 管理界面使用的图标集合。"
+
+#. translators: Application password creation email subject. %s: Site title.
+#: wp-includes/functions.php:9671
+msgid "[%s] Application Password Created"
+msgstr "[%s] 已创建应用程序密码"
 
 #: wp-includes/interactivity-api/class-wp-interactivity-api.php:1682
 msgid "The \"data-wp-html\" directive requires a reference that resolves to the value returned by wp_interactivity_as_dangerous_html(). Other values, such as strings of HTML, are not rendered and the content of the element is removed."
 msgstr "“data-wp-html”指令需要一个可以解析为 wp_interactivity_as_dangerous_html() 返回值的引用。其他值，例如 HTML 字符串，不会被渲染，且该元素的内容将被移除。"
 
+#: wp-includes/rest-api/endpoints/class-wp-rest-comments-controller.php:828
+msgid "Invalid reaction emoji."
+msgstr "无效的回应 emoji。"
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-comments-controller.php:801
+msgid "A reaction cannot be added to a resolved note."
+msgstr "无法向已解决的批注添加回应。"
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-comments-controller.php:788
+msgid "A reaction cannot be added to a trashed or spam note."
+msgstr "无法向已移至回收站或标记为垃圾的批注添加回应。"
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-comments-controller.php:779
+msgid "A reaction must be attached to a note on the same post."
+msgstr "回应必须附加到同一篇文章上的批注上。"
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-comments-controller.php:764
+msgid "A reaction must be attached to a note."
+msgstr "回应必须附加到批注上。"
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-comments-controller.php:754
+msgid "A reaction must have a parent note."
+msgstr "回应必须有父级批注。"
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-comments-controller.php:610
+msgid "Sorry, you are not allowed to add a reaction on behalf of another user."
+msgstr "抱歉，您不能代表另一位用户添加回应。"
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-comments-controller.php:2098
+msgid "The current user's reaction comment ID for this emoji, or 0 if they have not reacted."
+msgstr "当前用户以此 emoji 的回应评论 ID ，若未回应，则为 0。"
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-comments-controller.php:2093
+msgid "Total number of reactions with this emoji."
+msgstr "使用此 emoji 的回应总数。"
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-comments-controller.php:2085
+msgid "Aggregated reaction counts for this note, keyed by emoji hex key."
+msgstr "此批注的回应汇总计数，以 emoji 的十六进制值为索引。"
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-comments-controller.php:1417
+msgid "Sorry, you can only remove your own reactions."
+msgstr "抱歉，您只能移除您自己的回应。"
+
+#: wp-includes/class-wp-xmlrpc-server.php:3986
+#: wp-includes/rest-api/endpoints/class-wp-rest-comments-controller.php:1169
+#: wp-admin/includes/comment.php:85
+msgid "Reactions cannot be edited. Remove the reaction and add a new one instead."
+msgstr "回应无法编辑。请移除该回应，并添加一个新的回应替代。"
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-comments-controller.php:869
+msgid "You have already reacted with this emoji."
+msgstr "您已使用此 emoji 做出过回应了。"
+
+#: wp-includes/icons.php:107
+msgid "WordPress Admin"
+msgstr "WordPress 管理界面"
+
+#. translators: 1: $post, 2: WP_Post
+#: wp-includes/query.php:1890
+msgid "The %1$s argument must be a %2$s object."
+msgstr "%1$s 参数必须是一个 %2$s 对象。"
+
+#. translators: 1: $post_before, 2: WP_Post
+#: wp-includes/query.php:1910
+msgid "The %1$s argument must be a %2$s object or null."
+msgstr "%1$s 参数必须是一个 %2$s 对象或 null。"
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-abilities-v1-list-controller.php:288
+msgid "Capabilities the current user must have to run the ability."
+msgstr "当前用户运行该能力所必须具备的权限。"
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-abilities-v1-list-controller.php:410
+msgid "Limit results to abilities whose required capabilities the current user has. Abilities without required capabilities are always included. Permission callbacks don't run, so an included ability can still deny execution."
+msgstr "结果仅保留当前用户具备所需权限的能力。若某项能力未指定所需权限，则始终会被包含在内。权限回调函数不会运行，因此即便某项能力被包含在结果中，它仍可能拒绝执行。"
+
+#: wp-includes/interactivity-api/class-wp-interactivity-dangerous-html.php:79
+msgid "A token that marks HTML as trusted should not be unserialized. The unserialized token holds no HTML and does not render."
+msgstr "用于将 HTML 标记为可信的令牌不应被反序列化。反序列化后的令牌不包含任何 HTML，且不会渲染。"
+
+#. translators: %s: The HTML tag name of the element, in lowercase.
+#: wp-includes/interactivity-api/class-wp-interactivity-api.php:1668
+msgid "The \"data-wp-html\" directive is not supported on <%s> elements. The directive is ignored."
+msgstr "<%s> 元素不支持“data-wp-html”指令。该指令将被忽略。"
+
+#. translators: %s: The directive combined with data-wp-html, such as
+#. data-wp-text.
+#: wp-includes/interactivity-api/class-wp-interactivity-api.php:1646
+msgid "The \"data-wp-html\" directive cannot be combined with the \"%s\" directive on the same element. The \"data-wp-html\" directive is ignored."
+msgstr "在同一元素上，“data-wp-html”指令不能与“%s”指令同时使用。“data-wp-html”指令将被忽略。"
+
+#: wp-includes/icons.php:167
+msgid "Core icon collection manifest must provide a non-empty \"collections\" array for each icon."
+msgstr "核心图标集的信息清单必须为每个图标提供一个非空的“collections”数组。"
+
+#. translators: Do not translate USERNAME, APPLICATION_PASSWORD_NAME,
+#. ADMIN_EMAIL, SITENAME, SITEURL, EMAIL: those are placeholders.
+#: wp-includes/functions.php:9648
+msgid ""
+"Hi ###USERNAME###,\n"
+"\n"
+"A new application password was added to your account on ###SITENAME###. This password allows access to your account via the REST API.\n"
+"\n"
+"If you did not expect this, please contact the Site Administrator at\n"
+"###ADMIN_EMAIL###\n"
+"\n"
+"Application password name: ###APPLICATION_PASSWORD_NAME###\n"
+"Site: ###SITEURL###\n"
+"\n"
+"You can manage your application passwords in your account settings.\n"
+"\n"
+"This email has been sent to ###EMAIL###\n"
+"\n"
+"Regards,\n"
+"All at ###SITENAME###\n"
+"###SITEURL###"
+msgstr ""
+"您好，###USERNAME###：\n"
+"\n"
+"一个新的应用程序密码已添加至您在 ###SITENAME### 上的帐户。此密码允许通过 REST API 访问您的帐户。\n"
+"\n"
+"如果您未曾请求此操作，请联系站点管理员：\n"
+"###ADMIN_EMAIL###\n"
+"\n"
+"应用程序密码名称：###APPLICATION_PASSWORD_NAME###\n"
+"站点：###SITEURL###\n"
+"\n"
+"您可以在帐户设置中管理您的应用程序密码。\n"
+"\n"
+"此邮件已发送至 ###EMAIL###\n"
+"\n"
+"祝好，\n"
+"###SITENAME### 全体成员敬上\n"
+"###SITEURL###"
+
 #: wp-includes/class-wp-xmlrpc-server.php:326
 msgid "The username and password arguments should be strings."
 msgstr "username 和 password 参数应为字符串。"
+
+#: wp-includes/class-wp-icons-registry.php:169
+#: wp-includes/class-wp-icons-registry.php:179
+msgid "Icon keywords must be an array of strings."
+msgstr "图标关键字必须为字符串数组。"
+
+#: wp-includes/class-wp-icon-collections-registry.php:131
+msgid "Icon collection public property must be a boolean."
+msgstr "图标集合公共属性必须为布尔值。"
 
 #: wp-includes/class-wp-xmlrpc-server.php:851
 msgid "The fields argument must be an array."
 msgstr "fields 参数必须是一个数组。"
 
+#. translators: Default base for random content URLs, such as
+#. example.com/random/. This string is used in URLs, so it must be lowercase
+#. and contain only letters, numbers and hyphens. Transliterate it to Latin
+#. characters if needed.
+#: wp-includes/class-wp-rewrite.php:2237
+msgctxt "random content permalink base"
+msgid "random"
+msgstr "random"
+
+#: wp-includes/class-wp-navigation-fallback.php:278
+msgctxt "Title of a Navigation menu"
+msgid "Main"
+msgstr "主要"
+
+#. translators: 1: The name of a field collection. 2: Comma-separated list of
+#. folder names.
+#: wp-includes/class-wp-entity-fields-registry.php:1009
+msgid "A field can only be defined once in a field collection. These fields of the field collection \"%1$s\" are skipped because an earlier folder defines their id: %2$s."
+msgstr "字段在字段集中只能定义一次。由于先前的文件夹中已定义了下列字段的 ID，因此跳过字段集“%1$s”中的这些字段：%2$s。"
+
+#: wp-includes/class-wp-entity-actions-registry.php:698
+msgid "The rest of the actions of the call are unregistered."
+msgstr "该调用的其余操作均未注册。"
+
+#: wp-includes/class-wp-entity-actions-registry.php:657
+msgid "The rest of the actions of the call are stored."
+msgstr "该调用的其余操作已存储。"
+
+#. translators: %s: module
+#: wp-includes/class-wp-entity-fields-registry.php:906
+msgid "The %s of a field collection must be the id of a script module."
+msgstr "字段集的 %s 必须是脚本模块的 ID。"
+
+#. translators: %s: origin
+#. translators: %s: kind
+#. translators: %s: name
+#: wp-includes/class-wp-entity-fields-registry.php:888
+#: wp-includes/class-wp-entity-fields-registry.php:894
+#: wp-includes/class-wp-entity-fields-registry.php:900
+msgid "The %s of a field collection must be a non-empty string."
+msgstr "字段集的 %s 必须是非空字符串。"
+
+#. translators: %s: index.php
+#: wp-includes/class-wp-entity-fields-registry.php:882
+msgid "The %s of a field collection must return an array."
+msgstr "字段集的 %s 必须返回数组。"
+
+#: wp-includes/class-wp-entity-actions-registry.php:567
+#: wp-includes/class-wp-entity-fields-registry.php:716
+msgid "The origin must be a non-empty string."
+msgstr "源必须为非空字符串。"
+
+#. translators: 1: The name of a field collection. 2: The error.
+#: wp-includes/class-wp-entity-fields-registry.php:915
+msgid "The field collection \"%1$s\" is skipped. %2$s"
+msgstr "字段集“%1$s”已跳过。 %2$s"
+
+#. translators: 1: Entity kind, e.g. postType. 2: Entity name, e.g. page. 3:
+#. Comma-separated list of positions, e.g. #2, #4.
+#: wp-includes/class-wp-entity-actions-registry.php:692
+msgid "Every action id must be a non-empty string. These ids of %1$s \"%2$s\" are skipped: %3$s."
+msgstr "每个操作 ID 必须为一个非空字符串。 已跳过 %1$s “%2$s”中的下列 ID：%3$s。"
+
+#. translators: 1: The name of a field collection. 2: Comma-separated list of
+#. folder names. 3: field.php 4: id
+#: wp-includes/class-wp-entity-fields-registry.php:994
+msgid "The %3$s of a field must return an array, with a non-empty string %4$s if it sets one. These fields of the field collection \"%1$s\" are skipped: %2$s."
+msgstr "字段的 %3$s 必须返回一个数组；在设置了 %4$s 的情况下，则返回值中必须包括一个非空字符串作为其值。已跳过字段集“%1$s”中的下列字段：%2$s。"
+
+#. translators: 1: Entity kind, e.g. postType. 2: Entity name, e.g. page. 3:
+#. Comma-separated list of field ids, each with the error of its type.
+#: wp-includes/class-wp-entity-fields-registry.php:685
+msgid "These fields of %1$s \"%2$s\" have a type DataViews does not provide, so they render without a control: %3$s"
+msgstr "%1$s “%2$s” 的下列字段具有 DataViews 不提供的类型，因此它们将不使用控件进行渲染：%3$s"
+
+#. translators: 1: Entity kind, e.g. postType. 2: Entity name, e.g. page. 3:
+#. Comma-separated list of field ids. 4: register()
+#: wp-includes/class-wp-entity-fields-registry.php:281
+msgid "Only registered fields can be updated. These fields of %1$s \"%2$s\" are skipped because they are not registered: %3$s. Use %4$s to add a field."
+msgstr "只能更新已注册的字段。已跳过 %1$s “%2$s”中尚未注册的下列字段：%3$s。请使用 %4$s 添加一个字段。"
+
+#. translators: 1: Entity kind, e.g. postType. 2: Entity name, e.g. page. 3:
+#. Comma-separated list of field ids. 4: update()
+#: wp-includes/class-wp-entity-fields-registry.php:180
+msgid "A field can only be registered once. These fields of %1$s \"%2$s\" are skipped because they are already registered: %3$s. Use %4$s to change a registered field, or unregister it first to replace it."
+msgstr "一个字段只能注册一次。已跳过 %1$s“ %2$s” 中已经注册的下列字段：%3$s。请使用 %4$s 修改一个已注册的字段，或先取消注册该字段以替换其定义。"
+
+#. translators: 1: Entity kind, e.g. postType. 2: Entity name, e.g. page. 3:
+#. Comma-separated list of positions, e.g. #2, #4. 4: id
+#: wp-includes/class-wp-entity-fields-registry.php:802
+msgid "Every field definition must be an array with a non-empty string %4$s. These definitions of %1$s \"%2$s\" are skipped: %3$s. The rest of the fields of the call are stored."
+msgstr "每个字段定义都必须是包含非空字符串 %4$s 的数组。已跳过 %1$s“%2$s”中的下列定义：%3$s。该调用中的其余字段均已存储。"
+
+#. translators: 1: Entity kind, e.g. postType. 2: Entity name, e.g. page. 3:
+#. Comma-separated list of positions, e.g. #2, #4.
+#: wp-includes/class-wp-entity-fields-registry.php:844
+msgid "Every field id must be a non-empty string. These ids of %1$s \"%2$s\" are skipped: %3$s. The rest of the fields of the call are unregistered."
+msgstr "每个字段 ID 必须为非空字符串。 %1$s“%2$s”的下列 ID 被跳过：%3$s。 该调用的其余字段均未注册。"
+
+#: wp-includes/class-wp-entity-actions-registry.php:484
+msgid "The registered actions cannot be read until the `init` action has completed: the post types and supports they derive from are registered on `init`. Read them once `init` has completed, or hook `wp_entity_actions_api_init`."
+msgstr "在 `init` 操作完成之前，无法读取已注册的操作：文章类型及其所衍生的支持功能均在 `init` 阶段进行注册。请在 `init` 完成后读取它们，或使用 `wp_entity_actions_api_init` 钩子。"
+
+#. translators: 1: init, 2: wp_entity_fields_api_init
+#: wp-includes/class-wp-entity-fields-registry.php:584
+msgid "The registered fields cannot be read until the %1$s action has completed: the post types and supports they derive from are registered on %1$s. Read them once %1$s has completed, or hook %2$s."
+msgstr "在 %1$s 操作完成之前，无法读取已注册的字段：文章类型及其所衍生的支持功能均在 %1$s 阶段进行注册。请在 %1$s 完成后读取它们，或使用 %2$s 钩子。"
+
+#. translators: %s: wp_entity_fields_api_init
+#: wp-includes/class-wp-entity-fields-registry.php:645
+msgid "Fields can only be registered, updated, and unregistered on the %s action."
+msgstr "只能在 %s 操作上注册、更新和取消注册字段。"
+
+#. translators: 1: Entity kind, e.g. postType. 2: Entity name, e.g. page. 3:
+#. Comma-separated list of positions, e.g. #2, #4.
+#: wp-includes/class-wp-entity-actions-registry.php:651
+msgid "Every action definition must be an array with a non-empty string `id`. These definitions of %1$s \"%2$s\" are skipped: %3$s."
+msgstr "每个操作定义都必须为一个包含非空字符串 `id` 的数组。 已跳过 %1$s “%2$s” 的下列定义：%3$s。"
+
+#: wp-includes/class-wp-entity-actions-registry.php:614
+#: wp-includes/class-wp-entity-fields-registry.php:763
+msgid "The entity kind and the entity name must be non-empty strings."
+msgstr "实体种类和实体名称都必须为非空字符串。"
+
+#: wp-includes/class-wp-entity-actions-registry.php:589
+#: wp-includes/class-wp-entity-fields-registry.php:738
+msgid "The script module must be the id of a script module."
+msgstr "脚本模块必须以脚本模块的 ID 指定。"
+
+#: wp-includes/class-wp-entity-fields-registry.php:729
+msgid "The fields must be a list of non-empty field definitions."
+msgstr "字段必须为非空字段定义组成的列表。"
+
+#: wp-includes/class-wp-entity-actions-registry.php:580
+msgid "The actions must be a list of non-empty action definitions."
+msgstr "操作必须为非空操作定义组成的列表。"
+
+#: wp-includes/class-wp-entity-actions-registry.php:539
+msgid "Actions can only be registered and unregistered on the `wp_entity_actions_api_init` action."
+msgstr "只能在 `wp_entity_actions_api_init` 操作上注册和取消注册操作。"
+
+#. translators: 1: Entity kind, e.g. postType. 2: Entity name, e.g. page. 3:
+#. Comma-separated list of action ids, each with the error of a value.
+#: wp-includes/class-wp-entity-actions-registry.php:282
+msgid "These actions of %1$s \"%2$s\" have values DataViews does not support: %3$s"
+msgstr "%1$s “%2$s”的下列操作包含 DataViews 不支持的值：%3$s"
+
+#. translators: 1: Entity kind, e.g. postType. 2: Entity name, e.g. page. 3:
+#. Comma-separated list of field ids.
+#: wp-includes/class-wp-entity-fields-registry.php:166
+msgid "A field can only be registered once. These fields of %1$s \"%2$s\" appear more than once in the same call: %3$s. Only their first definition is registered."
+msgstr "一个字段只能注册一次。 %1$s “%2$s” 的下列字段在同一个调用中出现多次：%3$s。只有每个字段的第一个定义会被注册。"
+
+#: wp-includes/assets/icon-library-manifest.php:807
+msgctxt "icon label"
+msgid "WordPress"
+msgstr "WordPress"
+
+#: wp-includes/assets/icon-library-manifest.php:790
+msgctxt "icon label"
+msgid "Update"
+msgstr "更新"
+
+#: wp-includes/assets/icon-library-manifest.php:784
+msgctxt "icon label"
+msgid "Unlock"
+msgstr "解锁"
+
+#: wp-includes/assets/icon-library-manifest.php:774
+msgctxt "icon keyword"
+msgid "delete"
+msgstr "删除"
+
+#: wp-includes/assets/icon-library-manifest.php:771
+msgctxt "icon label"
+msgid "Trash"
+msgstr "回收站"
+
+#: wp-includes/class-wp-block-parser.php:105
+msgid "The document must be a string."
+msgstr "文档必须是字符串。"
+
+#: wp-includes/class-wp-block-parser.php:96
+msgid "Convert the document to a string before calling parse()."
+msgstr "调用 parse() 之前，请先将文档转换为字符串。"
+
+#. translators: 1: Icon name, 2: Admin bar node ID.
+#: wp-includes/class-wp-admin-bar.php:608
+msgid "The icon \"%1$s\" of the admin bar node \"%2$s\" is not registered."
+msgstr "管理栏节点“%2$s”的图标“%1$s”尚未注册。"
+
+#: wp-includes/build/scripts/core-fields/post_type_supports/publish_date/field.php:16
+msgid "Publish date"
+msgstr "发布日期"
+
+#: wp-includes/build/scripts/core-fields/post_type_supports/excerpt/field.php:12
+msgid "(no excerpt)"
+msgstr "（无摘要）"
+
+#: wp-includes/build/pages/font-library/page-wp-admin.php:338
+#: wp-includes/build/pages/font-library/page.php:299
+#: wp-includes/build/pages/options-connectors/page-wp-admin.php:338
+#: wp-includes/build/pages/options-connectors/page.php:299
+msgid "This screen requires JavaScript. Enable JavaScript in your browser settings and reload the page."
+msgstr "此屏幕需要 JavaScript 支持。 请在您的浏览器设置中启用 JavaScript，然后重新加载该页面。"
+
+#. translators: 1: Template part ID, 2: Error message.
+#: wp-includes/blocks/template-part.php:55
+msgid "Error loading the template part %1$s from the database: %2$s"
+msgstr "从数据库加载模板组件 %1$s 时出错：%2$s"
+
+#: wp-includes/assets/icon-library-manifest.php:778
+msgctxt "icon label"
+msgid "Trending Up"
+msgstr "趋势上升"
+
+#: wp-includes/assets/icon-library-manifest.php:765
+msgctxt "icon label"
+msgid "Tool"
+msgstr "工具"
+
+#: wp-includes/assets/icon-library-manifest.php:752
+msgctxt "icon label"
+msgid "Thumbs Up"
+msgstr "点赞"
+
+#: wp-includes/assets/icon-library-manifest.php:748
+msgctxt "icon keyword"
+msgid "dislike"
+msgstr "不喜欢"
+
+#: wp-includes/assets/icon-library-manifest.php:755
+msgctxt "icon keyword"
+msgid "like"
+msgstr "喜欢"
+
+#: wp-includes/assets/icon-library-manifest.php:696
+msgctxt "icon keyword"
+msgid "favorite"
+msgstr "收藏"
+
+#: wp-includes/assets/icon-library-manifest.php:681
+msgctxt "icon label"
+msgid "Skip Forward"
+msgstr "向前跳转"
+
+#: wp-includes/assets/icon-library-manifest.php:617
+msgctxt "icon label"
+msgid "Rotate Right"
+msgstr "向右旋转"
+
+#: wp-includes/assets/icon-library-manifest.php:605
+msgctxt "icon label"
+msgid "Repeat"
+msgstr "重复"
+
+#: wp-includes/assets/icon-library-manifest.php:570
+msgctxt "icon label"
+msgid "Post Comments"
+msgstr "文章评论"
+
+#: wp-includes/assets/icon-library-manifest.php:552
+msgctxt "icon label"
+msgid "Plugins"
+msgstr "插件"
+
+#: wp-includes/assets/icon-library-manifest.php:546
+msgctxt "icon label"
+msgid "Play"
+msgstr "播放"
+
+#: wp-includes/assets/icon-library-manifest.php:530
+msgctxt "icon keyword"
+msgid "edit"
+msgstr "编辑"
+
+#: wp-includes/assets/icon-library-manifest.php:516
+msgctxt "icon label"
+msgid "Pause"
+msgstr "暂停"
+
+#: wp-includes/assets/icon-library-manifest.php:504
+msgctxt "icon label"
+msgid "Page"
+msgstr "页面"
+
+#: wp-includes/assets/icon-library-manifest.php:469
+msgctxt "icon label"
+msgid "Megaphone"
+msgstr "扩音器"
+
+#: wp-includes/assets/icon-library-manifest.php:463
+msgctxt "icon label"
+msgid "Media"
+msgstr "媒体"
+
+#: wp-includes/assets/icon-library-manifest.php:451
+msgctxt "icon label"
+msgid "Lock"
+msgstr "锁定"
+
+#: wp-includes/assets/icon-library-manifest.php:445
+msgctxt "icon label"
+msgid "Link"
+msgstr "链接"
+
+#: wp-includes/assets/icon-library-manifest.php:439
+msgctxt "icon label"
+msgid "Layout"
+msgstr "布局"
+
+#: wp-includes/assets/icon-library-manifest.php:421
+msgctxt "icon label"
+msgid "Institution"
+msgstr "机构"
+
+#: wp-includes/assets/icon-library-manifest.php:380
+msgctxt "icon label"
+msgid "Grid"
+msgstr "网格"
+
+#: wp-includes/assets/icon-library-manifest.php:374
+msgctxt "icon label"
+msgid "Globe"
+msgstr "全球"
+
+#: wp-includes/assets/icon-library-manifest.php:362
+msgctxt "icon label"
+msgid "Funnel"
+msgstr "漏斗"
+
+#: wp-includes/assets/icon-library-manifest.php:358
+msgctxt "icon keyword"
+msgid "directory"
+msgstr "目录"
+
+#: wp-includes/assets/icon-library-manifest.php:355
+msgctxt "icon label"
+msgid "Folder"
+msgstr "文件夹"
+
+#: wp-includes/assets/icon-library-manifest.php:349
+msgctxt "icon label"
+msgid "Flip Vertical"
+msgstr "垂直翻转"
+
+#: wp-includes/assets/icon-library-manifest.php:343
+msgctxt "icon label"
+msgid "Flip Horizontal"
+msgstr "水平翻转"
+
+#: wp-includes/assets/icon-library-manifest.php:339
+msgctxt "icon keyword"
+msgid "attachment"
+msgstr "附件"
+
+#: wp-includes/assets/icon-library-manifest.php:339
+msgctxt "icon keyword"
+msgid "document"
+msgstr "文档"
+
+#: wp-includes/assets/icon-library-manifest.php:326
+msgctxt "icon keyword"
+msgid "caution"
+msgstr "注意"
+
+#: wp-includes/assets/icon-library-manifest.php:319
+msgctxt "icon keyword"
+msgid "letter"
+msgstr "信件"
+
+#: wp-includes/assets/icon-library-manifest.php:288
+msgctxt "icon label"
+msgid "Database"
+msgstr "数据库"
+
+#: wp-includes/assets/icon-library-manifest.php:282
+msgctxt "icon label"
+msgid "Dashboard"
+msgstr "仪表盘"
+
+#: wp-includes/assets/icon-library-manifest.php:267
+msgctxt "icon keyword"
+msgid "plus"
+msgstr "加"
+
+#: wp-includes/assets/icon-library-manifest.php:267
+msgctxt "icon keyword"
+msgid "add"
+msgstr "添加"
+
+#: wp-includes/assets/icon-library-manifest.php:246
+msgctxt "icon label"
+msgid "Columns"
+msgstr "列"
+
+#: wp-includes/assets/icon-library-manifest.php:240
+msgctxt "icon label"
+msgid "Cog"
+msgstr "齿轮"
+
+#: wp-includes/assets/icon-library-manifest.php:234
+msgctxt "icon label"
+msgid "Code"
+msgstr "代码"
+
+#: wp-includes/assets/icon-library-manifest.php:228
+msgctxt "icon label"
+msgid "Cloud Upload"
+msgstr "上传至云端"
+
+#: wp-includes/assets/icon-library-manifest.php:222
+msgctxt "icon label"
+msgid "Cloud"
+msgstr "云"
+
+#: wp-includes/assets/icon-library-manifest.php:216
+msgctxt "icon label"
+msgid "Close"
+msgstr "关闭"
+
+#: wp-includes/assets/icon-library-manifest.php:146
+#: wp-includes/assets/icon-library-manifest.php:326
+msgctxt "icon keyword"
+msgid "warning"
+msgstr "警告"
+
+#: wp-includes/assets/icon-library-manifest.php:146
+#: wp-includes/assets/icon-library-manifest.php:326
+msgctxt "icon keyword"
+msgid "alert"
+msgstr "警告"
+
+#: wp-includes/assets/icon-library-manifest.php:107
+msgctxt "icon label"
+msgid "Button"
+msgstr "按钮"
+
+#: wp-includes/assets/icon-library-manifest.php:101
+msgctxt "icon label"
+msgid "Brush"
+msgstr "画笔"
+
+#: wp-includes/assets/icon-library-manifest.php:73
+msgctxt "icon label"
+msgid "Backup"
+msgstr "备份"
+
+#: wp-includes/assets/icon-library-manifest.php:69
+msgctxt "icon keyword"
+msgid "music"
+msgstr "音乐"
+
+#: wp-includes/assets/icon-library-manifest.php:56
+msgctxt "icon keyword"
+msgid "placeholder"
+msgstr "占位符"
+
+#: wp-includes/assets/icon-library-manifest.php:56
+msgctxt "icon keyword"
+msgid "generic"
+msgstr "通用"
+
+#: wp-includes/assets/icon-library-manifest.php:53
+msgctxt "icon label"
+msgid "Asterisk"
+msgstr "星号"
+
+#: wp-includes/assets/icon-library-manifest.php:56
+msgctxt "icon keyword"
+msgid "wildcard"
+msgstr "通配符"
+
+#: wp-includes/abilities/class-wp-abilities-users.php:834
+msgid "Total number of result pages available for the request."
+msgstr "该请求可用的结果总页数。"
+
+#: wp-includes/abilities/class-wp-abilities-users.php:830
+msgid "Total number of users matching the request, across all pages."
+msgstr "所有页面中符合该请求的用户总数。"
+
+#: wp-includes/abilities/class-wp-abilities-users.php:784
+msgid "Maximum number of users to return per page."
+msgstr "每页返回的最大用户数。"
+
+#: wp-includes/assets/icon-library-manifest.php:358
+msgctxt "icon keyword"
+msgid "archive"
+msgstr "归档"
+
+#: wp-includes/class-wp-admin-bar.php:489
+msgid "Skip toolbar"
+msgstr "跳过工具栏"
+
+#: wp-includes/assets/icon-library-manifest.php:745
+msgctxt "icon label"
+msgid "Thumbs Down"
+msgstr "点踩"
+
+#: wp-includes/assets/icon-library-manifest.php:675
+msgctxt "icon label"
+msgid "Skip Back"
+msgstr "向后跳转"
+
+#: wp-includes/assets/icon-library-manifest.php:270
+msgctxt "icon label"
+msgid "Crop"
+msgstr "裁剪"
+
+#: wp-includes/assets/icon-library-manifest.php:319
+msgctxt "icon keyword"
+msgid "post"
+msgstr "文章"
+
+#: wp-includes/blocks/breadcrumbs.php:191
+msgctxt "aria label"
+msgid "Breadcrumbs"
+msgstr "面包屑"
+
+#: wp-includes/assets/icon-library-manifest.php:669
+msgctxt "icon label"
+msgid "Sites"
+msgstr "站点"
+
+#: wp-includes/assets/icon-library-manifest.php:611
+msgctxt "icon label"
+msgid "Rotate Left"
+msgstr "向左旋转"
+
+#: wp-includes/assets/icon-library-manifest.php:594
+msgctxt "icon label"
+msgid "Reaction"
+msgstr "回应"
+
+#: wp-includes/assets/icon-library-manifest.php:540
+msgctxt "icon label"
+msgid "Pin"
+msgstr "图钉"
+
+#: wp-includes/assets/icon-library-manifest.php:267
+msgctxt "icon keyword"
+msgid "new"
+msgstr "新增"
+
+#: wp-includes/assets/icon-library-manifest.php:146
+#: wp-includes/assets/icon-library-manifest.php:326
+msgctxt "icon keyword"
+msgid "exclamation"
+msgstr "惊叹号"
+
+#: wp-includes/assets/icon-library-manifest.php:69
+msgctxt "icon keyword"
+msgid "note"
+msgstr "批注"
+
+#: wp-includes/assets/icon-library-manifest.php:276
+msgctxt "icon label"
+msgid "Currency Dollar"
+msgstr "货币符号"
+
+#: wp-includes/assets/icon-library-manifest.php:63
+#: wp-includes/assets/icon-library-manifest.php:319
+msgctxt "icon keyword"
+msgid "email"
+msgstr "电子邮件"
+
+#. translators: 1: Action id. 2: Property name, e.g. callback.
+#: wp-includes/class-wp-entity-actions-registry.php:270
+msgid "%1$s (%2$s can only come from a script module, so it is removed.)"
+msgstr "%1$s（%2$s 只能来自脚本模块，因此已移除。）"
+
+#. translators: 1: Entity kind, e.g. postType. 2: Entity name, e.g. page. 3:
+#. Comma-separated list of action ids.
+#: wp-includes/class-wp-entity-actions-registry.php:197
+msgid "An action can only be registered once. These actions of %1$s \"%2$s\" are skipped because they are already registered: %3$s. Unregister an action first to replace it."
+msgstr "一项操作只能注册一次。 已跳过 %1$s “%2$s” 中已经注册的下列操作：%3$s。 要替换某项操作，请先将其取消注册。"
+
+#. translators: 1: Entity kind, e.g. postType. 2: Entity name, e.g. page. 3:
+#. Comma-separated list of action ids.
+#: wp-includes/class-wp-entity-actions-registry.php:183
+msgid "An action can only be registered once. These actions of %1$s \"%2$s\" appear more than once in the same call: %3$s. Only their first definition is registered."
+msgstr "一项操作只能注册一次。 %1$s “%2$s” 的以下操作在同一个调用中出现多次：%3$s。 只有每项操作的第一个定义会被注册。"
+
+#: wp-includes/ai-client/class-wp-ai-client-embedding-builder.php:122
+msgid "Embedding generation was prevented by a filter."
+msgstr "嵌入生成已被筛选条件阻止。"
+
+#: wp-includes/abilities/class-wp-abilities-users.php:815
+msgid "The readable users on the requested page."
+msgstr "所请求页面上的可读用户。"
+
+#: wp-includes/abilities/class-wp-abilities-users.php:778
+msgid "Page of results to return. Requesting a page beyond the last one is an error. Check `pagination.total_pages` in the result before requesting later pages."
+msgstr "要返回的结果页码。请求超出最后一页的页码会导致错误。请在请求后续页面之前检查结果中的 `pagination.total_pages`。"
+
+#: wp-includes/abilities/class-wp-abilities-users.php:769
+msgid "Limit each returned user to these fields. A field such as `registered` returns all of its sub-fields, while a path such as `registered.gmt` returns only that sub-field. If omitted or empty, a lean set of common read fields is returned. The `id` field is always included, and fields the current user cannot view are omitted rather than causing an error."
+msgstr "将返回的每个用户限制为这些字段。指定类似于 `registered` 这样的字段会返回其所有子字段，而指定类似于 `registered.gmt` 这样的路径则仅返回该子字段。如果省略或为空，则会返回一组精简的常用读取字段集。结果始终包含 `id` 字段，并且会省略当前用户无权查看的字段，而不会导致错误。"
+
+#: wp-includes/abilities/class-wp-abilities-users.php:760
+msgid "Selects the users to return. Every given filter must match, and a list matches users with any of its values. Results are ordered by username, and values that match no readable user are left out rather than causing an error. If omitted, every readable user is returned. Callers without permission to list users only see public authors, who have published posts in a publicly viewable post type. To read your own profile, use the `core/get-user-info` ability."
+msgstr "选择要返回的用户。必须匹配每个给定的筛选条件，筛选条件为列表时，若用户符合列表中的任一值，即视为匹配。结果按用户名排序，未匹配到任何可读用户的值将被忽略，而不会导致错误。如果省略此项，则返回所有可读用户。没有列出用户权限的调用者只能看到那些在公开可查看的文章类型中发布过文章的公开作者。要读取您自己的个人资料，请使用 `core/get-user-info` 能力。"
+
+#: wp-includes/abilities/class-wp-abilities-users.php:470
+msgid "Author archive URL for the user."
+msgstr "用户的作者归档页 URL。"
+
+#: wp-includes/abilities/class-wp-abilities-users.php:757
+msgid "Limit results to users with published posts. Use true for all publicly viewable post types, or provide post type names."
+msgstr "将结果限制为发布过文章的用户。使用 true 表示所有公开可查看的文章类型，或直接提供文章类型名称。"
+
+#: wp-includes/abilities/class-wp-abilities-users.php:737
+msgid "Filter users by one or more roles. Requires permission to list users."
+msgstr "按一个或多个角色筛选用户。需要列出用户的权限。"
+
+#: wp-includes/abilities/class-wp-abilities-users.php:727
+msgid "Limit results to users with these usernames. Requires permission to list users. If `pagination.per_page` is omitted, every matching user is returned on the first page."
+msgstr "将结果限制为具有这些用户名的用户。需要列出用户的权限。如果省略 `pagination.per_page`，则所有匹配的用户将在第一页返回。"
+
+#: wp-includes/abilities/class-wp-abilities-users.php:716
+msgid "Limit results to users with these slugs. If `pagination.per_page` is omitted, every matching user is returned on the first page."
+msgstr "将结果限制为具有这些别名的用户。如果省略 `pagination.per_page`，则所有匹配的用户将在第一页返回。"
+
+#: wp-includes/abilities/class-wp-abilities-users.php:705
+msgid "Limit results to users with these IDs. If `pagination.per_page` is omitted, every matching user is returned on the first page."
+msgstr "将结果限制为具有这些 ID 的用户。如果省略 `pagination.per_page`，则所有匹配的用户将在第一页返回。"
+
+#: wp-includes/abilities/class-wp-abilities-users.php:516
+msgid "The registration date, in ISO 8601 format using the site's timezone. Null when the stored date is not a valid date."
+msgstr "注册日期，以站点时区下的 ISO 8601 格式显示。当存储的日期不是有效日期时为 null。"
+
+#: wp-includes/abilities/class-wp-abilities-users.php:521
+msgid "The registration date, in ISO 8601 format as GMT. Null when the stored date is not a valid date."
+msgstr "注册日期，以格林威治标准时间（GMT）时区下的 ISO 8601 格式显示。当存储的日期不是有效日期时为 null。"
+
+#: wp-includes/abilities/class-wp-abilities-users.php:455
+msgid "Description of the user. Present when the current user can view it."
+msgstr "用户的描述。当前用户有权查看时出现于返回值中。"
+
+#: wp-includes/abilities/class-wp-abilities-users.php:465
+msgid "URL of the user. Present when the current user can view it."
+msgstr "用户的 URL。当前用户有权查看时出现于返回值中。"
+
+#: wp-includes/abilities/class-wp-abilities-users.php:486
+msgid "Login name for the user. Present when the current user can view it."
+msgstr "用户的登录名。当前用户有权查看时出现于返回值中。"
+
+#: wp-includes/abilities/class-wp-abilities-users.php:491
+msgid "The email address for the user. Null when the user has no stored address, or when the stored address is not a valid email. Present when the current user can view it."
+msgstr "用户的电子邮件地址。当用户没有已存储的地址，或存储的地址不是有效的电子邮件地址时为 null。当前用户有权查看时出现于返回值中。"
+
+#: wp-includes/abilities/class-wp-abilities-users.php:495
+msgid "First name for the user. Present when the current user can view it."
+msgstr "用户的名字。当前用户有权查看时出现于返回值中。"
+
+#: wp-includes/abilities/class-wp-abilities-users.php:499
+msgid "Last name for the user. Present when the current user can view it."
+msgstr "用户的姓氏。当前用户有权查看时出现于返回值中。"
+
 #: wp-includes/abilities/class-wp-abilities-users.php:503
 msgid "The nickname for the user. Present when the current user can view it."
-msgstr "用户的昵称。在当前用户有权查看时显示。"
+msgstr "用户的昵称。当前用户有权查看时出现于返回值中。"
+
+#: wp-includes/abilities/class-wp-abilities-users.php:507
+msgid "Locale for the user. Present when the current user can view it."
+msgstr "用户的地区语言设置。当前用户有权查看时出现于返回值中。"
+
+#: wp-includes/abilities/class-wp-abilities-users.php:524
+msgid "The registration date for the user. Present when the current user can view it."
+msgstr "用户的注册日期。当前用户有权查看时出现于返回值中。"
+
+#: wp-includes/abilities/class-wp-abilities-users.php:528
+msgid "Roles assigned to the user. Present when the current user can view them."
+msgstr "分配给该用户的角色。当前用户有权查看时出现于返回值中。"
+
+#: wp-includes/abilities/class-wp-abilities-users.php:478
+msgid "Avatar URLs for the user, keyed by image size in pixels. A size is null when no avatar URL can be resolved for it. Present when the show_avatars option is enabled."
+msgstr "用户的头像 URL，以像素为单位的图像尺寸作为键。当无法解析某尺寸值对应的头像 URL 时，该尺寸值为 null。启用 show_avatars 选项时出现于返回值中。"
+
+#: wp-includes/abilities/class-wp-abilities-users.php:117
+msgid "Query Users"
+msgstr "查询使用者"
 
 #: wp-includes/abilities/class-wp-abilities-users.php:256
 msgid "The has_published_posts filter must be true or list one or more post type names."
 msgstr "has_published_posts 筛选条件必须为 true，或列出一个或多个文章类型名称。"
 
+#: wp-includes/abilities/class-wp-abilities-users.php:249
+msgid "Sorry, you are not allowed to filter users by username."
+msgstr "抱歉，您无权按用户名筛选用户。"
+
 #: wp-includes/abilities/class-wp-abilities-users.php:228
 msgid "The roles filter must list one or more role names."
 msgstr "roles 筛选条件必须列出一个或多个角色名称。"
+
+#. translators: %s: The name of the filter, such as ids.
+#: wp-includes/abilities/class-wp-abilities-users.php:210
+msgid "The %s filter must list one or more valid values."
+msgstr "%s 筛选条件必须列出一个或多个有效值。"
+
+#: wp-includes/abilities/class-wp-abilities-users.php:118
+msgid "Retrieves a paginated list of readable WordPress users, optionally filtered by IDs, slugs, usernames, roles, or published-post authorship. Callers without permission to list users only see public authors. To read your own profile, use `core/get-user-info`. Requires an authenticated user."
+msgstr "以分页列表的形式，检索可读的 WordPress 用户，可按 ID、别名、用户名、角色或已发布文章的作者身份进行筛选。没有列出用户权限的调用方只能看到公开作者。如需读取您自己的个人资料，请使用 `core/get-user-info`。需要已通过身份验证的用户。"
+
+#. translators: 1: Option name, 2: Setting name exposed to abilities, 3: Option
+#. name.
+#: wp-includes/abilities/class-wp-abilities-settings.php:255
+msgid "The \"%1$s\" setting is exposed to abilities as \"%2$s\", a name already used by the \"%3$s\" setting, which is no longer exposed."
+msgstr "“%1$s”设置以“%2$s”这一名称向各项能力公开，但该名称已被“%3$s”设置使用，而后者现已不再公开。"
+
+#: wp-includes/abilities/class-wp-abilities-settings.php:84
+msgid "Get Settings"
+msgstr "获取设置"
+
+#: wp-includes/abilities/class-wp-abilities-settings.php:211
+msgid "A map of setting name to its current value."
+msgstr "设置名称到其当前值的映射。"
+
+#: wp-includes/abilities/class-wp-abilities-settings.php:191
+msgid "Return only the settings with these names. If omitted or empty, all settings allowed by the group filter are returned. When both filters are given, only settings matching both are returned."
+msgstr "仅返回具有这些名称的设置。如果省略或为空，则返回群组筛选条件允许的所有设置。同时提供两个筛选条件时，仅返回同时符合这两个条件的设置。"
+
+#: wp-includes/abilities/class-wp-abilities-settings.php:182
+msgid "Return only settings that belong to this settings group. If omitted, settings of every group are returned."
+msgstr "仅返回属于此设置群组的设置。如果省略，则返回所有分组的设置。"
+
+#: wp-includes/abilities/class-wp-abilities-settings.php:85
+msgid "Returns WordPress settings as a flat map of setting name to value. By default returns all settings exposed to abilities, or optionally a subset filtered by settings group, by setting name, or both. A setting whose value does not match its schema is left out. Requires an authenticated user who can manage options."
+msgstr "返回WordPress 设置，形式为设置名称到其对应值的扁平映射 。默认情况下，返回所有向能力公开的设置，也可根据设置群组、设置名称或两者组合进行筛选，以获取其中的子集。若某项设置的值与其结构定义不符，则该项会被排除。调用者需要是已通过身份验证且具有管理选项权限的用户。"
+
+#: wp-includes/abilities/class-wp-abilities-content.php:1330
+#: wp-includes/abilities/class-wp-abilities-users.php:837
+msgid "The totals of the request, across all pages."
+msgstr "跨所有页面的请求总计。"
+
+#: wp-includes/abilities/class-wp-abilities-content.php:1327
+msgid "Total number of query result pages available for the underlying query. May include pages whose rows are withheld by row-level permission checks."
+msgstr "底层查询可用的查询结果总页数。可能包含那些因行级权限检查导致其行被排除的页面。"
+
+#: wp-includes/abilities/class-wp-abilities-content.php:1323
+msgid "Total number of posts matching the underlying query, across all pages. May exceed the number of returned posts when row-level permission checks withhold some of them."
+msgstr "所有页面中符合底层查询的文章总数。当行级权限检查排除部分文章时，该数量可能超过返回的文章数。"
+
+#: wp-includes/abilities/class-wp-abilities-content.php:1269
+#: wp-includes/abilities/class-wp-abilities-users.php:787
+msgid "Selects the page of results to return."
+msgstr "选择要返回的结果页面。"
+
+#: wp-includes/abilities/class-wp-abilities-content.php:1242
+msgid "Filter by parent post ID. Only supported for hierarchical post types. Use 0 for top-level posts."
+msgstr "按父文章 ID 筛选。仅支持具有层级结构的文章类型。使用 0 表示顶级文章。"
 
 #: wp-includes/abilities/class-wp-abilities-content.php:1237
 msgid "Filter by the post author, given as the `id` or the `slug` the `author` field of a post returns. An `id` matches the author ID stored on the post, even when that user no longer exists. A `slug` that names no user or a user the current user may not see, as the `author` field reports them, or an `id` and a `slug` that name different users, match no post. Only supported for post types that support authors."
 msgstr "按照文章作者名称筛选，给定文章的 `author` 字段所返回的 `id` 或 `slug`。`id` 将会匹配文章所储存的作者 ID，即便该用户已不存在。若 `slug` 没有用户与之关联，或者关联到的用户对当前用户不可见（由 `author` 的返回值决定），又或者 `id` 与 `slug` 关联到的是不同的用户，则在这些情况下不会匹配到任何内容。仅在文章类型支持作者时适用。"
 
+#. translators: 1: Default number of posts per page, 2: Maximum number of posts
+#. per page.
+#: wp-includes/abilities/class-wp-abilities-content.php:1263
+msgid "Maximum number of posts to return per page. Defaults to %1$d, or to %2$d when `where.ids` or `where.slugs` is given."
+msgstr "每页返回的最大文章数。默认为 %1$d，当提供 `where.ids` 或 `where.slugs` 时，默认为 %2$d。"
+
+#: wp-includes/abilities/class-wp-abilities-content.php:1255
+msgid "Page of results to return. Defaults to 1. Requesting a page beyond the last one is an error, unless no post matches the query: then any page returns empty `items` and zero totals. Check `pagination.total_pages` in the result before requesting later pages."
+msgstr "返回的结果页码。默认为 1。请求超出最后一页的页码会报错，除非没有文章符合查询条件，而此时请求任意页码都会返回空的 `items`，且总数为 0。请求后续页面前，请先检查返回结果中的 `pagination.total_pages`。"
+
+#: wp-includes/abilities/class-wp-abilities-content.php:1313
+msgid "The readable posts on the requested page, ordered by post date, newest first. Can be empty even when `pagination.total` is not zero, because the totals can count matching posts the current user cannot read."
+msgstr "所请求页面中可读取的文章，按文章日期从新到旧排序。即使 `pagination.total` 不为零，结果也可能为空，因为总数可能包含符合条件但当前用户无权读取的文章。"
+
+#: wp-includes/abilities/class-wp-abilities-content.php:1245
+msgid "Selects the posts to return: the readable posts of a `type`, filtered by any of `ids`, `slugs`, `status`, `author`, and `parent`. A post must match every given filter."
+msgstr "选择要返回的文章：指定 `type` 类型中可读取的文章，可按 `ids`、`slugs`、`status`、`author` 和 `parent` 中的任意一个筛选。文章必须符合所有指定的筛选条件。"
+
 #: wp-includes/abilities/class-wp-abilities-content.php:1234
 msgid "The author's user slug (nicename), as `author.slug` is returned and as the REST API users endpoint returns it in `slug`."
 msgstr "作者的用户别名（友好名称），与 `author.slug` 的返回值一致，以及与 REST API 用户端点的返回值中的 `slug` 字段一致。"
+
+#: wp-includes/abilities/class-wp-abilities-content.php:1219
+msgid "Filter readable posts by one or more post statuses. Defaults to publish, or, when `ids` or `slugs` is given, to every status the current user may query. Statuses that are not publicly viewable, other than private, require edit access."
+msgstr "按一个或多个文章状态筛选可读取的文章。默认为已发布，如果给出了 `ids` 或 `slugs`，则默认为当前用户可以查询的所有状态。除私密状态外，非公开可见的状态均需要编辑权限才可查询。"
+
+#: wp-includes/abilities/class-wp-abilities-content.php:1229
+msgid "The user ID of the author, as `author.id` is returned."
+msgstr "作者的用户 ID，与 `author.id` 的返回值相同。"
+
+#: wp-includes/abilities/class-wp-abilities-content.php:1209
+msgid "Limit the query to posts with these slugs. Each slug is sanitized as a post slug is, so `Hello-World` matches `hello-world`. A slug can match several posts, such as pages under different parents, and every match is returned. The order of the slugs does not affect the order of the results. If `pagination.per_page` is omitted, every matching post is returned on the first page, up to the `per_page` maximum."
+msgstr "将查询限制为具有这些别名的文章。每个别名都会按文章别名的规则进行过滤，因此 `Hello-World` 会匹配 `hello-world`。一个别名可以匹配多篇文章，例如位于不同父页面下的页面，所有匹配的文章都会返回。别名的顺序不影响结果的顺序。如果省略 `pagination.per_page`，第一页会返回所有匹配的文章，最多不超过 `per_page` 的上限。"
+
+#: wp-includes/abilities/class-wp-abilities-content.php:1198
+msgid "Limit the query to these post IDs. The order of the IDs does not affect the order of the results. If `pagination.per_page` is omitted, every matching post is returned on the first page."
+msgstr "将查询限制为这些文章 ID。ID 的顺序不影响结果的顺序。如果省略 `pagination.per_page`，第一页会返回所有匹配的文章。"
+
+#: wp-includes/abilities/class-wp-abilities-content.php:1187
+msgid "Post type to query for readable posts."
+msgstr "所要查询的可读取文章的文章类型。"
+
+#. translators: %s: Comma-separated list of field paths.
+#: wp-includes/abilities/class-wp-abilities-content.php:1151
+msgid "Limit each returned post to these fields. A field such as `title` returns all of its sub-fields the current user can see, while a path such as `title.rendered` returns only that sub-field. The `id` is always included. If omitted or empty, the default fields are returned: %s. Requested fields that do not apply to a post are left out of it: raw sub-fields, such as `content.raw`, when the current user cannot edit the post, and fields its post type does not support, such as `parent` for a post type that is not hierarchical. A returned post may therefore hold only its `id`. Password-protected posts differ: when the current user cannot edit one, its `excerpt.rendered` and `content.rendered` are returned as empty strings rather than left out, with `protected` set to true."
+msgstr "将每篇返回的文章限制为这些字段。像 `title` 这样的字段会返回当前用户可见的它的所有子字段，而像 `title.rendered` 这样的路径只返回该子字段。`id` 始终包含在结果内。如果省略或为空，则返回默认字段：%s。请求的字段如果不适用于某篇文章，就会从该文章中略去：例如当前用户无法编辑某个文章时就会略过 `content.raw` 这类原始子字段，又例如非层级结构的文章类型就会略去 `parent` 这种文章类型本身不支持的字段。因此，返回的某个文章可能只包含它的 `id`。受密码保护的文章则有所不同：当前用户无法编辑该文章时，它的 `excerpt.rendered` 和 `content.rendered` 字段会返回空字符串而不是被略去，同时 `protected` 字段设为 true。"
 
 #: wp-includes/abilities/class-wp-abilities-content.php:1104
 msgid "The parent post ID. Present for hierarchical post types."
 msgstr "父级文章的 ID。仅适用于具有层级结构的文章类型。"
 
-#: wp-includes/abilities/class-wp-abilities-content.php:1100
-msgid "The post author. Present when the post type supports authors."
-msgstr "文章作者。仅在文章类型支持作者时提供。"
-
 #: wp-includes/abilities/class-wp-abilities-content.php:1093
 msgid "The author's display name, as the REST API users endpoint returns it in `name`. Null when the author no longer exists or the current user may not see them."
 msgstr "作者的显示名称，对应 REST API 用户端点返回的 `name` 字段。当作者已不存在或当前用户无权查看该作者时，值为 null。"
 
-#: wp-includes/abilities/class-wp-abilities-content.php:1081
-msgid "The post content. Present when the post type supports the editor."
-msgstr "文章内容。仅在文章类型支持编辑器时提供。"
-
-#: wp-includes/abilities/class-wp-abilities-content.php:1062
-msgid "The post excerpt. Present when the post type supports excerpts."
-msgstr "文章摘要。仅在文章类型支持摘要时提供。"
-
 #: wp-includes/abilities/class-wp-abilities-content.php:1055
 msgid "The rendered post excerpt (HTML). Empty when withheld for a password-protected post."
 msgstr "渲染后的文章摘要（HTML）。对于受密码保护的文章，摘要无法提供，此处为空。"
-
-#: wp-includes/abilities/class-wp-abilities-content.php:1070
-msgid "The raw, unfiltered post content (block markup). Present when the current user can edit the post."
-msgstr "未经过滤的原始文章内容（区块标记）。仅在当前用户有权编辑该文章时提供。"
 
 #: wp-includes/abilities/class-wp-abilities-content.php:1074
 msgid "The rendered post content. Empty when withheld for a password-protected post."
@@ -443,6 +1581,26 @@ msgstr "作者的用户 ID，与 `author.id` 筛选条件接受的值相同。"
 msgid "The author's user slug (nicename), as the REST API users endpoint returns it in `slug`, and as the `author.slug` filter takes it. Null when the author no longer exists or the current user may not see them."
 msgstr "作者的用户别名（友好名称），对应 REST API 用户端点返回值中的 `slug` 字段，也是 `author.slug` 筛选条件接受的值。当作者已不存在或当前用户无权查看该作者时，值为 null。"
 
+#: wp-includes/abilities/class-wp-abilities-content.php:1062
+msgid "The post excerpt. Present when the post type supports excerpts."
+msgstr "文章摘要。文章类型支持摘要时出现于返回值中。"
+
+#: wp-includes/abilities/class-wp-abilities-content.php:1051
+msgid "The raw post excerpt. Present when the current user can edit the post."
+msgstr "原始文章摘要。当前用户有权编辑该文章时出现于返回值中。"
+
+#: wp-includes/abilities/class-wp-abilities-content.php:1070
+msgid "The raw, unfiltered post content (block markup). Present when the current user can edit the post."
+msgstr "未经过滤的原始文章内容（区块标记）。当前用户有权编辑该文章时出现于返回值中。"
+
+#: wp-includes/abilities/class-wp-abilities-content.php:1081
+msgid "The post content. Present when the post type supports the editor."
+msgstr "文章内容。文章类型支持编辑器时出现于返回值中。"
+
+#: wp-includes/abilities/class-wp-abilities-content.php:1100
+msgid "The post author. Present when the post type supports authors."
+msgstr "文章作者。文章类型支持作者时出现于返回值中。"
+
 #: wp-includes/abilities/class-wp-abilities-content.php:985
 msgid "The post status."
 msgstr "文章状态"
@@ -455,6 +1613,65 @@ msgstr "文章类型"
 msgid "The post ID."
 msgstr "文章 ID"
 
+#: wp-includes/abilities/class-wp-abilities-content.php:1040
+msgid "The rendered post title."
+msgstr "渲染后的文章标题。"
+
+#: wp-includes/abilities/class-wp-abilities-content.php:1028
+msgid "The permalink URL."
+msgstr "固定链接 URL。"
+
+#: wp-includes/abilities/class-wp-abilities-content.php:1023
+msgid "The post slug."
+msgstr "文章别名。"
+
+#: wp-includes/abilities/class-wp-abilities-content.php:1019
+msgid "The last modified date."
+msgstr "最后修改日期。"
+
+#: wp-includes/abilities/class-wp-abilities-content.php:1002
+msgid "The publication date."
+msgstr "发布日期。"
+
+#. translators: %s: Parameter.
+#: wp-includes/abilities/class-wp-abilities-content.php:586
+msgid "The %s filter must list valid post statuses."
+msgstr "%s 筛选条件必须列出有效的文章状态。"
+
+#. translators: %s: Parameter.
+#: wp-includes/abilities/class-wp-abilities-content.php:572
+msgid "The %s filter must list one or more post statuses."
+msgstr "%s 筛选条件必须列出一个或多个文章状态。"
+
+#. translators: %s: Parameter.
+#: wp-includes/abilities/class-wp-abilities-content.php:557
+msgid "The %s filter must list one or more valid post slugs."
+msgstr "%s 筛选条件必须列出一个或多个有效的文章别名。"
+
+#. translators: %s: Parameter.
+#: wp-includes/abilities/class-wp-abilities-content.php:545
+msgid "The %s filter must list one or more valid post IDs."
+msgstr "%s 筛选条件必须列出一个或多个有效的文章 ID。"
+
+#. translators: %s: Parameter.
+#: wp-includes/abilities/class-wp-abilities-content.php:510
+msgid "The %s slug must be a non-empty string."
+msgstr "%s 别名必须为非空字符串。"
+
+#. translators: %s: Parameter.
+#: wp-includes/abilities/class-wp-abilities-content.php:500
+msgid "The %s ID must be a positive integer."
+msgstr "%s ID 必须为正整数。"
+
+#. translators: %s: Parameter.
+#: wp-includes/abilities/class-wp-abilities-content.php:486
+msgid "The %s filter must be an object with an id or a slug."
+msgstr "%s 筛选条件必须是包含 id 或 slug 的对象。"
+
+#: wp-includes/abilities/class-wp-abilities-content.php:432
+msgid "The requested content was not found."
+msgstr "未找到所请求的内容。"
+
 #: wp-includes/abilities/class-wp-abilities-content.php:414
 #: wp-includes/abilities/class-wp-abilities-users.php:186
 msgid "The where filter must be an object."
@@ -462,11 +1679,65 @@ msgstr "where 的筛选条件必须为一个对象。"
 
 #: wp-includes/abilities/class-wp-abilities-content.php:146
 msgid "Retrieves a paginated list of the readable posts of a post type exposed to abilities, filtered by any of post IDs, slugs, status, author, and parent. Requires an authenticated user. Filters are exact-match only; the ability does not perform full-text search."
-msgstr "在那些开放能力的文章类型中，以分页列表的形式获取可读文章，并以文章的 ID、别名、状态、作者或者上级内容来筛选。要求已认证的用户。筛选条件为精确匹配；能力不会执行全文搜索。"
+msgstr "在那些开放能力的文章类型中，以分页列表的形式检索可读文章，并以文章的 ID、别名、状态、作者或者上级内容来筛选。要求已认证的用户。筛选条件为精确匹配；能力不会执行全文搜索。"
+
+#: wp-includes/abilities/class-wp-abilities-content.php:1016
+msgid "The last modified date, in ISO 8601 format as GMT. Null when the date cannot be resolved."
+msgstr "最后修改日期，以格林威治标准时间（GMT）时区下的 ISO 8601 格式显示。当日期无法解析时为 null。"
+
+#: wp-includes/abilities/class-wp-abilities-content.php:1011
+msgid "The last modified date, in ISO 8601 format using the site's timezone. Null when the date cannot be resolved."
+msgstr "最后修改日期，以站点时区下的 ISO 8601 格式显示。当日期无法解析时为 null。"
+
+#: wp-includes/abilities/class-wp-abilities-content.php:999
+msgid "The publication date, in ISO 8601 format as GMT. Null when the date cannot be resolved."
+msgstr "发布日期，以格林威治标准时间（GMT）时区下的 ISO 8601 格式显示。当日期无法解析时为 null。"
+
+#: wp-includes/abilities/class-wp-abilities-content.php:994
+msgid "The publication date, in ISO 8601 format using the site's timezone. Null when the date cannot be resolved."
+msgstr "发布日期，以站点时区下的 ISO 8601 格式显示。当日期无法解析时为 null。"
+
+#. translators: %s: Parameter.
+#: wp-includes/abilities/class-wp-abilities-content.php:472
+msgid "The %s filter is only supported for post types that support authors."
+msgstr "%s 筛选条件仅支持那些支持作者的文章类型。"
+
+#: wp-includes/abilities/class-wp-abilities-content.php:457
+msgid "The parent filter must be a non-negative integer."
+msgstr "父级筛选条件必须是非负整数。"
+
+#: wp-includes/abilities/class-wp-abilities-content.php:452
+msgid "The parent filter is only supported for hierarchical post types."
+msgstr "父级筛选条件仅支持具有层级结构的文章类型。"
+
+#: wp-includes/abilities/class-wp-abilities-content.php:1036
+msgid "The raw post title. Present when the current user can edit the post."
+msgstr "原始文章标题。当前用户有权编辑该文章时出现于返回值中。"
+
+#: wp-includes/abilities/class-wp-abilities-content.php:1043
+msgid "The post title. Present when the post type supports titles."
+msgstr "文章标题。文章类型支持标题时出现于返回值中。"
 
 #: wp-includes/abilities/class-wp-abilities-content.php:145
 msgid "Query Content"
 msgstr "查询内容"
+
+#: wp-includes/abilities.php:43
+msgid "Abilities that retrieve or manage posts and other content."
+msgstr "检索或管理文章及其他内容的能力。"
+
+#. translators: %s ability name.
+#: wp-includes/abilities-api/class-wp-ability.php:848
+msgid "Ability \"%s\" must provide a valid permission callback, or omit it and declare required capabilities."
+msgstr "能力「%s」必须提供有效的权限回调，或者省略它并声明所需权限。"
+
+#: wp-includes/abilities-api/class-wp-ability.php:351
+msgid "The ability properties must provide a valid `permission_callback` function or a non-empty `required_capabilities` list."
+msgstr "能力属性必须提供有效的 `permission_callback` 函数或非空的 `required_capabilities` 列表。"
+
+#: wp-includes/abilities-api/class-wp-ability.php:334
+msgid "The ability properties should provide a valid `required_capabilities` list of non-empty strings."
+msgstr "能力属性应提供有效的 `required_capabilities` 列表，其中各项为非空字符串。"
 
 #: wp-includes/class-wp-xmlrpc-server.php:7123
 msgid "Only one pingback can be processed per request."
@@ -1177,10 +2448,6 @@ msgstr "名字。"
 msgid "First Name"
 msgstr "名字"
 
-#: wp-includes/abilities.php:192
-msgid "Locale code for the user, such as en_US."
-msgstr "用户的语言区域代码，例如 en_US。"
-
 #: wp-includes/abilities.php:184
 msgid "Roles assigned to the user, such as administrator, editor, author, contributor, or subscriber."
 msgstr "分配给用户的角色，例如管理员、编辑、作者、投稿者或订阅者。"
@@ -1206,13 +2473,17 @@ msgstr "用户选择的公开显示名称。"
 msgid "WordPress Version"
 msgstr "WordPress 版本"
 
-#: wp-includes/abilities.php:94
-msgid "The site locale in dash form (e.g. en-US)."
-msgstr "站点的语言区域代码，使用连字符格式（例如 en-US）。"
-
 #: wp-includes/abilities.php:173
 msgid "User Nicename"
 msgstr "用户友好名称"
+
+#: wp-includes/abilities.php:94
+msgid "The site locale in dash form (e.g. en-US)."
+msgstr "站点的地区语言代码，使用连字符格式（例如 en-US）。"
+
+#: wp-includes/abilities.php:192
+msgid "Locale code for the user, such as en_US."
+msgstr "用户的地区语言代码，例如 en_US。"
 
 #: wp-includes/abilities.php:88
 msgid "Site Charset"
@@ -5554,17 +6825,17 @@ msgctxt "template part area"
 msgid "Footer"
 msgstr "页脚"
 
-#: wp-includes/block-template-utils.php:183
-msgctxt "Template name"
-msgid "Author Archives"
-msgstr "作者存档"
-
 #: wp-includes/admin-bar.php:199 wp-admin/about.php:58
 #: wp-admin/contribute.php:13 wp-admin/contribute.php:22
 #: wp-admin/contribute.php:36 wp-admin/credits.php:39 wp-admin/freedoms.php:42
 #: wp-admin/privacy.php:36
 msgid "Get Involved"
 msgstr "参与"
+
+#: wp-includes/block-template-utils.php:183
+msgctxt "Template name"
+msgid "Author Archives"
+msgstr "作者归档"
 
 #: wp-includes/block-template-utils.php:216
 msgid "Displays when a visitor views a non-existent page, such as a dead link or a mistyped URL."
@@ -5582,10 +6853,6 @@ msgstr "当访客在您网站上执行搜索时显示。"
 msgid "Displays when a visitor views the dedicated page that exists for any media attachment."
 msgstr "当访客查看存在的媒体附件的专用页面时显示。"
 
-#: wp-includes/block-template-utils.php:196
-msgid "Displays a post archive when a specific date is visited (e.g., example.com/2023/)."
-msgstr "显示特定日期的文章存档（例如，example.com/2023/）。"
-
 #: wp-includes/block-template-utils.php:200
 msgid "Displays a post tag archive. This template will serve as a fallback when a more specific template (e.g. Tag: Pizza) cannot be found."
 msgstr "显示文章标签归档。 此模板将在找不到具体的标签（例如，标签：披萨）模板时作为回退使用。"
@@ -5593,6 +6860,10 @@ msgstr "显示文章标签归档。 此模板将在找不到具体的标签（�
 #: wp-includes/block-template-utils.php:192
 msgid "Displays a custom taxonomy archive. Like categories and tags, taxonomies have terms which you use to classify things. For example: a taxonomy named \"Art\" can have multiple terms, such as \"Modern\" and \"18th Century.\" This template will serve as a fallback when a more specific template (e.g. Taxonomy: Art) cannot be found."
 msgstr "显示自定义分类法归档。 与分类和标签一样，分类法也有用于对事物进行分类的术语。 例如：名为「艺术」的分类法可以包含多个项目，比如「现代艺术」和「18 世纪艺术」。 此模板将在找不到更具体的模板（例如，分类法「艺术」）时作为回退使用。"
+
+#: wp-includes/block-template-utils.php:196
+msgid "Displays a post archive when a specific date is visited (e.g., example.com/2023/)."
+msgstr "显示特定日期的文章归档（例如，example.com/2023/）。"
 
 #: wp-includes/block-template-utils.php:188
 msgid "Displays a post category archive. This template will serve as a fallback when a more specific template (e.g. Category: Recipes) cannot be found."
@@ -11537,6 +12808,11 @@ msgstr "未能将项目分类法加入数据库。"
 msgid "<a href=\"%1$s\" %2$s>Learn how to describe the purpose of the image%3$s</a>. Leave empty if the image is purely decorative."
 msgstr "<a href=\"%1$s\" %2$s>描述此图片的用途 %3$s</a>。如此图片仅作装饰用，请留空。"
 
+#. translators: %s: Plugin name.
+#: wp-includes/class-wp-recovery-mode-email-service.php:280
+msgid "In this case, WordPress caught an error with one of your plugins, %s."
+msgstr "这次，WordPress 发现了您的插件造成的错误：%s。"
+
 #. translators: Do not translate LINK, EXPIRES, CAUSE, DETAILS, SITEURL,
 #. PAGEURL, SUPPORT. DEBUG: those are placeholders.
 #: wp-includes/class-wp-recovery-mode-email-service.php:153
@@ -11578,11 +12854,6 @@ msgstr ""
 "###DEBUG###\n"
 "\n"
 "###DETAILS###"
-
-#. translators: %s: Plugin name.
-#: wp-includes/class-wp-recovery-mode-email-service.php:280
-msgid "In this case, WordPress caught an error with one of your plugins, %s."
-msgstr "这次，WordPress 发现了您的插件造成的错误：%s。"
 
 #. translators: %s: Theme name.
 #: wp-includes/class-wp-recovery-mode-email-service.php:286
@@ -11989,10 +13260,6 @@ msgctxt "localized PHP upgrade information page"
 msgid "https://wordpress.org/support/update-php/"
 msgstr "https://cn.wordpress.org/support/update-php/"
 
-#: wp-includes/rest-api/endpoints/class-wp-rest-taxonomies-controller.php:420
-msgid "Whether to generate a default UI for managing this taxonomy."
-msgstr "是否生成管理此分类法的缺省 UI。"
-
 #: wp-includes/rest-api/endpoints/class-wp-rest-taxonomies-controller.php:424
 msgid "Whether to allow automatic creation of taxonomy columns on associated post-types table."
 msgstr "是否允许在关联的 post-types 数据表上自动创建分类法列。"
@@ -12041,6 +13308,10 @@ msgstr "此资源由您的主机提供商提供，为您的站点独有。要获
 #: wp-includes/js/dist/media-utils.js:31919
 msgid "%1$s, %2$s"
 msgstr "%1$s 、 %2$s"
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-taxonomies-controller.php:420
+msgid "Whether to generate a default UI for managing this taxonomy."
+msgstr "是否生成管理此分类法的默认 UI。"
 
 #: wp-includes/user.php:3133 wp-includes/user.php:3314
 #: wp-includes/user.php:3368
@@ -18016,7 +19287,7 @@ msgstr "https://learn.wordpress.org/"
 #. value.
 #: wp-includes/widgets.php:307
 msgid "No %1$s was set in the arguments array for the \"%2$s\" sidebar. Defaulting to \"%3$s\". Manually set the %1$s to \"%3$s\" to silence this notice and keep existing sidebar content."
-msgstr "「%2$s」侧边栏的参数数组中未设置 %1$s，缺省为「%3$s」。要消除此通知并保持现有的侧边栏内容，请手动将 %1$s 设置为「%3$s」。"
+msgstr "「%2$s」侧边栏的参数数组中未设置 %1$s，默认为「%3$s」。要消除此通知并保持现有的侧边栏内容，请手动将 %1$s 设置为「%3$s」。"
 
 #: wp-includes/customize/class-wp-customize-themes-panel.php:48
 msgctxt "theme"
@@ -25313,27 +26584,6 @@ msgstr "边栏"
 msgid "Name"
 msgstr "显示名称"
 
-#: wp-includes/class-wp-customize-nav-menus.php:1280
-#: wp-includes/class-wp-editor.php:1274 wp-includes/class-wp-editor.php:1889
-#: wp-includes/customize/class-wp-customize-nav-menu-item-control.php:111
-#: wp-includes/embed.php:1209 wp-includes/media-template.php:907
-#: wp-includes/media-template.php:1133 wp-includes/media-template.php:1256
-#: wp-includes/media-template.php:1330 wp-includes/media-template.php:1421
-#: wp-includes/media.php:5146 wp-includes/media.php:5839
-#: wp-includes/widgets/class-wp-widget-media-image.php:113
-#: wp-includes/js/dist/block-editor.js:117733
-#: wp-includes/js/dist/block-editor.js:118021
-#: wp-includes/js/dist/block-library.js:46732 wp-admin/comment.php:197
-#: wp-admin/edit-form-comment.php:69
-#: wp-admin/includes/class-walker-nav-menu-edit.php:198
-#: wp-admin/includes/class-wp-links-list-table.php:139
-#: wp-admin/includes/class-wp-links-list-table.php:155
-#: wp-admin/includes/media.php:3061 wp-admin/includes/nav-menu.php:366
-#: wp-admin/includes/template.php:502
-#: wp-admin/includes/class-wp-ms-sites-list-table.php:359
-msgid "URL"
-msgstr "网址"
-
 #: wp-includes/build/scripts/core-actions/post_type_supports/restore/action.php:11
 #: wp-includes/js/dist/editor.js:119250
 #: wp-admin/includes/class-wp-comments-list-table.php:399
@@ -25358,6 +26608,27 @@ msgstr "恢复"
 #: wp-admin/includes/revision.php:297
 msgid "%s ago"
 msgstr "%s 前"
+
+#: wp-includes/class-wp-customize-nav-menus.php:1280
+#: wp-includes/class-wp-editor.php:1274 wp-includes/class-wp-editor.php:1889
+#: wp-includes/customize/class-wp-customize-nav-menu-item-control.php:111
+#: wp-includes/embed.php:1209 wp-includes/media-template.php:907
+#: wp-includes/media-template.php:1133 wp-includes/media-template.php:1256
+#: wp-includes/media-template.php:1330 wp-includes/media-template.php:1421
+#: wp-includes/media.php:5146 wp-includes/media.php:5839
+#: wp-includes/widgets/class-wp-widget-media-image.php:113
+#: wp-includes/js/dist/block-editor.js:117733
+#: wp-includes/js/dist/block-editor.js:118021
+#: wp-includes/js/dist/block-library.js:46732 wp-admin/comment.php:197
+#: wp-admin/edit-form-comment.php:69
+#: wp-admin/includes/class-walker-nav-menu-edit.php:198
+#: wp-admin/includes/class-wp-links-list-table.php:139
+#: wp-admin/includes/class-wp-links-list-table.php:155
+#: wp-admin/includes/media.php:3061 wp-admin/includes/nav-menu.php:366
+#: wp-admin/includes/template.php:502
+#: wp-admin/includes/class-wp-ms-sites-list-table.php:359
+msgid "URL"
+msgstr "网址"
 
 #. translators: %s: Search query.
 #: wp-includes/general-template.php:1457

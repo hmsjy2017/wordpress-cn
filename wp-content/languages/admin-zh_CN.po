@@ -2,7 +2,7 @@
 # This file is distributed under the same license as the WordPress - 7.2.x - Development - Administration package.
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-10 13:59:59+0000\n"
+"PO-Revision-Date: 2026-12-10 16:14:05+0000\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -95,7 +95,7 @@ msgstr "隆重推出 Ipsum——下一款默认主题"
 
 #: wp-admin/about.php:72
 msgid "WordPress 7.2 gives your words a fresh place to start. Ipsum, the new default theme, is a minimal blank canvas for blogging that&#8217;s ready to make your own. Text shadows and form styling in Global Styles add new ways to shape how your site looks, all without writing custom CSS. A new /random/ address invites readers to rediscover your archive, Notes now support emoji reactions, and refreshed icons in the admin bring more visual consistency across WordPress."
-msgstr "WordPress 7.2 为您的文字提供全新的起点。Ipsum——新的默认主题——是一块极简的博客空白画布，随时可由您亲手塑造。全局样式中的文字阴影和表单样式，为塑造站点外观带来了新的方法，所有这些都无需编写自定义 CSS。全新的 /random/ 地址邀请读者重新发现您的存档。批注现已支持表情回应。管理界面的图标全面更新，让 WordPress 各处的视觉更加一致。"
+msgstr "WordPress 7.2 为您的文字提供全新的起点。Ipsum——新的默认主题——是一块极简的博客空白画布，随时可由您亲手塑造。全局样式中的文字阴影和表单样式，为塑造站点外观带来了新的方法，所有这些都无需编写自定义 CSS。全新的 /random/ 地址邀请读者重新发现您的归档。批注现已支持表情回应。管理界面的图标全面更新，让 WordPress 各处的视觉更加一致。"
 
 #. translators: 1: Documentation URL, 2: local
 #: wp-admin/user-edit.php:908
@@ -7389,7 +7389,7 @@ msgstr "<strong>用户</strong>——这里显示该站点所关联的用户。�
 
 #: wp-admin/includes/ms.php:1197
 msgid "<strong>Info</strong> &mdash; The site URL is rarely edited as this can cause the site to not work properly. The Registered date and Last Updated date are displayed. Network admins can mark a site as archived, spam, deleted and mature, to remove from public listings or disable."
-msgstr "<strong>信息</strong>——您不应经常编辑站点 URL，这可能让您的站点停止正常工作。注册日期和最后更新日期在这里显示。站点管理员可以将一个站点标记为已存档、垃圾、已删除或成人内容，也可以将站点从公开列表中移除或禁用站点。"
+msgstr "<strong>信息</strong> &mdash; 您不应经常编辑站点 URL，这可能让您的站点停止正常工作。注册日期和最后更新日期在这里显示。站点管理员可以将一个站点标记为已存档、垃圾、已删除或成人内容，也可以将站点从公开列表中移除或停用站点。"
 
 #: wp-admin/includes/ms.php:1196
 msgid "The menu is for editing information specific to individual sites, particularly if the admin area of a site is unavailable."
@@ -9886,7 +9886,7 @@ msgstr "在小屏幕设备上预览时，您可点击左下方的「隐藏控制
 
 #: wp-admin/themes.php:175
 msgid "The theme being previewed is fully interactive &mdash; navigate to different pages to see how the theme handles posts, archives, and other page templates. The settings may differ depending on what theme features the theme being previewed supports. To accept the new settings and activate the theme all in one step, click the Activate &amp; Publish button above the menu."
-msgstr "当前预览的主题是可互动的——您可以点击不同的页面来查看主题如何显示文章、存档和其他页面模板。根据主题所支持功能不同，您可以调整的项目也不同。要应用您在实时预览界面的设置，请点击左上角的「启用并发布」按钮。"
+msgstr "当前预览的主题是可互动的——您可以点击不同的页面来查看主题如何显示文章、归档和其他页面模板。根据主题所支持功能不同，您可以调整的项目也不同。要应用您在实时预览界面的设置，请点击左上角的「启用并发布」按钮。"
 
 #: wp-admin/themes.php:174
 msgid "Tap or hover on any theme then click the Live Preview button to see a live preview of that theme and change theme options in a separate, full-screen view. You can also find a Live Preview button at the bottom of the theme details screen. Any installed theme can be previewed and customized in this way."
@@ -12936,7 +12936,7 @@ msgstr "您的个人资料包含您的个人信息和账户信息，以及使用
 #. translators: %s: /wp-content/themes
 #: wp-admin/theme-install.php:118
 msgid "You can Upload a theme manually if you have already downloaded its ZIP archive onto your computer (make sure it is from a trusted and original source). You can also do it the old-fashioned way and copy a downloaded theme&#8217;s folder via FTP into your %s directory."
-msgstr "您可以手动上传从别处下载的 .zip 主题压缩包文件（请确认其来源可靠）；也可以使用传统方式，将下载的主题文件通过 FTP 拷贝至您网站的 %s 目录中。"
+msgstr "您可以通过已经下载到您电脑的 ZIP 格式压缩文件（请确认其来源可靠）手动上传主题。您也可以使用传统方式，将已下载的主题文件解压缩后的文件夹通过 FTP 拷贝至您站点的 %s 目录中。"
 
 #: wp-admin/edit-form-advanced.php:394
 msgid "<strong>Send Trackbacks</strong> &mdash; Trackbacks are a way to notify legacy blog systems that you&#8217;ve linked to them. Enter the URL(s) you want to send trackbacks. If you link to other WordPress sites they&#8217;ll be notified automatically using pingbacks, and this field is unnecessary."
@@ -15897,7 +15897,7 @@ msgstr "正在启用维护模式&#8230;"
 #: wp-admin/includes/class-file-upload-upgrader.php:89
 #: wp-admin/includes/file.php:1693 wp-admin/includes/file.php:1891
 msgid "Incompatible Archive."
-msgstr "存档不兼容。"
+msgstr "压缩文件不兼容。"
 
 #: wp-admin/includes/class-wp-upgrader.php:204 wp-admin/includes/file.php:1779
 #: wp-admin/includes/file.php:1965 wp-admin/includes/file.php:2058

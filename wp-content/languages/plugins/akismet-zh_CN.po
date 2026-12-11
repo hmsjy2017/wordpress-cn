@@ -29,10 +29,25 @@ msgstr "如果您认为您的站点不应归类为商业站点，<a class=\"akis
 msgid "Your current subscription is for <a class=\"akismet-external-link\" href=\"%1$s\" target=\"_blank\" rel=\"noopener\">personal, non-commercial use%2$s</a>. Please upgrade your plan to continue using Akismet."
 msgstr "您当前的订阅仅适用于<a class=\"akismet-external-link\" href=\"%1$s\" target=\"_blank\" rel=\"noopener\">个人非商业用途%2$s</a>。 请升级您的套餐以继续使用 Akismet。"
 
-#. translators: The placeholder is a URL for checking pending comments.
-#: views/notice.php:211
-msgid "Would you like to <a href=\"%s\">scan pending comments for spam</a>?"
-msgstr "是否要<a href=\"%s\">扫描待处理评论中的垃圾信息</a>？"
+#: class.akismet-admin.php:117
+msgid "API key for Akismet."
+msgstr "Akismet 的 API 密钥。"
+
+#: class.akismet-admin.php:116
+msgid "Akismet API Key"
+msgstr "Akismet API Key"
+
+#: views/config.php:104
+msgid "Copy API key"
+msgstr "复制 API 密钥"
+
+#: views/config.php:72
+msgid "View detailed stats"
+msgstr "查看详细统计数据"
+
+#: class-akismet-connector.php:130
+msgid "Protect your site from spam."
+msgstr "保护您的站点免遭垃圾邮件侵扰。"
 
 #: views/config.php:268
 msgid "MCP (Model Context Protocol) allows AI assistants to access Akismet statistics and spam checking features."
@@ -58,29 +73,9 @@ msgstr "允许 "
 msgid "Tool access"
 msgstr "工具访问权限"
 
-#: views/config.php:104
-msgid "Copy API key"
-msgstr "复制 API 密钥"
-
-#: views/config.php:72
-msgid "View detailed stats"
-msgstr "查看详细统计数据"
-
 #: class.akismet-rest-api.php:65
 msgid "If true, allow MCP clients to access Akismet data and functionality."
 msgstr "如果为 true，则允许 MCP 客户端访问 Akismet 数据和功能。"
-
-#: class.akismet-admin.php:117
-msgid "API key for Akismet."
-msgstr "Akismet 的 API 密钥。"
-
-#: class.akismet-admin.php:116
-msgid "Akismet API Key"
-msgstr "Akismet API Key"
-
-#: class-akismet-connector.php:130
-msgid "Protect your site from spam."
-msgstr "保护您的站点免遭垃圾邮件侵扰。"
 
 #: class-akismet-abilities.php:67
 msgid "Abilities for spam protection and comment moderation with Akismet."
@@ -242,6 +237,11 @@ msgstr "通过 Akismet 垃圾邮件过滤器检查评论，以确定其属于垃
 msgid "Check comment for spam"
 msgstr "检查评论是否为垃圾邮件"
 
+#. translators: The placeholder is a URL for checking pending comments.
+#: views/notice.php:211
+msgid "Would you like to <a href=\"%s\">scan pending comments for spam</a>?"
+msgstr "是否要<a href=\"%s\">扫描待处理评论中的垃圾信息</a>？"
+
 #: views/notice.php:357
 msgid "Increase your limit"
 msgstr "提高您的上限"
@@ -256,21 +256,25 @@ msgstr "添加 %s 订阅"
 msgid "Your Akismet usage has been over your plan&#8217;s limit for two consecutive months. Next month, we will restrict your account after you reach the limit. Increase your limit to make sure your site stays protected from spam."
 msgstr "您的 Akismet 使用量已连续两个月超出套餐上限。 下个月，我们将在您达到上限后限制您的账户。 提高您的上限，确保您的站点持续免受垃圾邮件侵扰。"
 
-#. translators: 1: URL to the Akismet contact form, 2: hidden screen-reader
-#. text noting the link opens in a new tab.
-#: views/notice.php:234
-msgid "Please enter a new key or <a class=\"akismet-external-link\" href=\"%1$s\" target=\"_blank\" rel=\"noopener\">contact Akismet support%2$s</a>"
-msgstr "请输入新密钥或<a class=\"akismet-external-link\" href=\"%1$s\" target=\"_blank\" rel=\"noopener\">联系 Akismet 支持人员%2$s</a>"
-
 #: views/notice.php:188 views/setup-jetpack.php:53
 msgid "Once you've chosen a plan, return here to complete your setup."
 msgstr "选择套餐后，请返回此处完成设置。"
+
+#: views/notice.php:113
+msgid "Your web host or server administrator has disabled PHP&#8217;s <code>gethostbynamel</code> function."
+msgstr "您的网络托管服务提供商或服务器管理员已禁用 PHP 的 <code>gethostbynamel</code> 功能。"
 
 #. translators: 1: URL to the Akismet pricing page, 2: hidden screen-reader
 #. text noting the link opens in a new tab.
 #: views/notice.php:185
 msgid "Please <a class=\"akismet-external-link\" href=\"%1$s\" target=\"_blank\" rel=\"noopener\">choose a free or paid plan%2$s</a> so Akismet can protect your site from spam."
 msgstr "请<a class=\"akismet-external-link\" href=\"%1$s\" target=\"_blank\" rel=\"noopener\">选择免费或付费套餐%2$s</a>，以便 Akismet 能保护您的站点免受垃圾邮件侵害。"
+
+#. translators: 1: URL to the Akismet contact form, 2: hidden screen-reader
+#. text noting the link opens in a new tab.
+#: views/notice.php:234
+msgid "Please enter a new key or <a class=\"akismet-external-link\" href=\"%1$s\" target=\"_blank\" rel=\"noopener\">contact Akismet support%2$s</a>"
+msgstr "请输入新密钥或<a class=\"akismet-external-link\" href=\"%1$s\" target=\"_blank\" rel=\"noopener\">联系 Akismet 支持人员%2$s</a>"
 
 #. translators: 1: clickable URL to the Akismet account upgrade page, 2: hidden
 #. screen-reader text noting the link opens in a new tab.
@@ -297,10 +301,6 @@ msgstr "请访问 <a class=\"akismet-external-link\" href=\"%1$s\" target=\"_bla
 #: views/notice.php:119
 msgid "Please contact your web host or firewall administrator and give them <a class=\"akismet-external-link\" href=\"%1$s\" target=\"_blank\" rel=\"noopener\">this information about Akismet&#8217;s system requirements%2$s</a>"
 msgstr "请联系您的网络托管服务提供商或防火墙管理员，并向他们提供<a class=\"akismet-external-link\" href=\"%1$s\" target=\"_blank\" rel=\"noopener\">有关 Akismet 系统要求的以下信息%2$s</a>"
-
-#: views/notice.php:113
-msgid "Your web host or server administrator has disabled PHP&#8217;s <code>gethostbynamel</code> function."
-msgstr "您的网络托管服务提供商或服务器管理员已禁用 PHP 的 <code>gethostbynamel</code> 功能。"
 
 #: class.akismet-admin.php:737
 msgid "Akismet provisionally cleared this comment."
@@ -358,13 +358,13 @@ msgstr "Akismet 清除了此评论，并通过 Webhook 更新了其状态。"
 msgid "Akismet caught this comment as spam and updated its status via webhook."
 msgstr "Akismet 将此评论视为垃圾评论，并通过 Webhook 更新了其状态。"
 
-#: views/notice.php:204
-msgid "Akismet is now protecting your site from spam."
-msgstr "Akismet 正在保护您的站点免遭垃圾邮件侵扰。"
-
 #: views/config.php:331
 msgid "Account overview"
 msgstr "账户概览"
+
+#: views/notice.php:204
+msgid "Akismet is now protecting your site from spam."
+msgstr "Akismet 正在保护您的站点免遭垃圾邮件侵扰。"
 
 #. translators: %1$s: spam folder link, %2$d: delete interval in days
 #: views/config.php:202
@@ -388,14 +388,6 @@ msgstr "返回设置"
 msgid "Subscription type"
 msgstr "订阅类型"
 
-#: views/config.php:242
-msgid "To help your site with transparency under privacy laws like the GDPR, Akismet can display a notice to your users under your comment forms."
-msgstr "为了帮助您的网站在隐私法（如 GDPR）下保持透明度，Akismet 可以在评论表单下向用户显示通知。"
-
-#: views/config.php:164
-msgid "Spam filtering"
-msgstr "垃圾评论过滤"
-
 #: views/config.php:99 views/enter.php:9
 msgid "API key"
 msgstr "API密钥"
@@ -403,6 +395,14 @@ msgstr "API密钥"
 #: views/config.php:42
 msgid "Akismet stats"
 msgstr "Akismet 统计数据"
+
+#: views/config.php:242
+msgid "To help your site with transparency under privacy laws like the GDPR, Akismet can display a notice to your users under your comment forms."
+msgstr "为了帮助您的网站在隐私法（如 GDPR）下保持透明度，Akismet 可以在评论表单下向用户显示通知。"
+
+#: views/config.php:164
+msgid "Spam filtering"
+msgstr "垃圾评论过滤"
 
 #. Author of the plugin
 #: akismet.php
@@ -471,10 +471,6 @@ msgstr "您的API密钥已失效。"
 msgid "Checking for Spam (%1$s%)"
 msgstr "正在检查垃圾评论（%1$s％）"
 
-#: class.akismet-admin.php:849
-msgid "No comment history."
-msgstr "没有评论历史记录。"
-
 #: class.akismet-admin.php:782
 msgid "Akismet was unable to recheck this comment."
 msgstr "Akismet 无法重新检查该评论。"
@@ -492,17 +488,21 @@ msgstr "评论已被 %s 捕获。"
 msgid "Akismet is not configured. Please enter an API key."
 msgstr "Akismet 尚未完成配置。请输入 API 密钥。"
 
-#: views/enter.php:7
-msgid "Enter your API key"
-msgstr "输入您的 API 密钥"
+#: class.akismet-admin.php:849
+msgid "No comment history."
+msgstr "没有评论历史记录。"
+
+#: class.akismet-admin.php:551
+msgid "You don&#8217;t have permission to do that."
+msgstr "您没有权限执行此操作。"
 
 #: class.akismet-admin.php:1394
 msgid "Akismet could not recheck your comments for spam."
 msgstr "Akismet 无法重新检查队列中的垃圾评论。"
 
-#: class.akismet-admin.php:551
-msgid "You don&#8217;t have permission to do that."
-msgstr "您没有权限执行此操作。"
+#: views/enter.php:7
+msgid "Enter your API key"
+msgstr "输入您的 API 密钥"
 
 #: class.akismet-cli.php:167
 msgid "Stats response could not be decoded."
@@ -524,26 +524,22 @@ msgstr "不展示隐私通知。"
 msgid "Display a privacy notice under your comment forms."
 msgstr "在您的评论表单下展示隐私通知。"
 
-#: views/config.php:221
-msgid "Akismet privacy notice"
-msgstr "Akismet 隐私声明"
-
 #: views/config.php:216
 msgid "Privacy"
 msgstr "隐私"
 
-#. translators: %s: Akismet privacy URL
-#: class.akismet.php:2288
-msgid "This site uses Akismet to reduce spam. <a href=\"%s\" target=\"_blank\" rel=\"nofollow noopener\">Learn how your comment data is processed.</a>"
-msgstr "这个站点使用 Akismet 来减少垃圾评论。<a href=\"%s\" target=\"_blank\" rel=\"nofollow noopener\">了解你的评论数据如何被处理</a>。"
+#: views/config.php:221
+msgid "Akismet privacy notice"
+msgstr "Akismet 隐私声明"
 
 #: class.akismet-admin.php:107
 msgid "We collect information about visitors who comment on Sites that use our Akismet Anti-spam service. The information we collect depends on how the User sets up Akismet for the Site, but typically includes the commenter's IP address, user agent, referrer, and Site URL (along with other information directly provided by the commenter such as their name, username, email address, and the comment itself)."
 msgstr "我们收集在使用 Akismet 反垃圾邮件服务的网站上发表评论的访客信息。我们收集的信息取决于用户如何为网站设置 Akismet，但通常包括评论者的 IP 地址、用户代理、引荐来源网址和网站 URL（以及评论者直接提供的其他信息，如姓名、用户名、电子邮件地址，以及评论本身）。"
 
-#: class.akismet.php:632
-msgid "Comment discarded."
-msgstr "评论已丢弃。"
+#. translators: %s: Akismet privacy URL
+#: class.akismet.php:2288
+msgid "This site uses Akismet to reduce spam. <a href=\"%s\" target=\"_blank\" rel=\"nofollow noopener\">Learn how your comment data is processed.</a>"
+msgstr "这个站点使用 Akismet 来减少垃圾评论。<a href=\"%s\" target=\"_blank\" rel=\"nofollow noopener\">了解你的评论数据如何被处理</a>。"
 
 #: class.akismet-rest-api.php:206
 msgid "This site's API key is hardcoded and cannot be deleted."
@@ -569,6 +565,10 @@ msgstr "如果为true，则在评论列表页面中显示评论作者旁边已�
 msgid "If true, Akismet will automatically discard the worst spam automatically rather than putting it in the spam folder."
 msgstr "如果为true，Akismet会自动丢弃最糟糕的垃圾评论，而不是将其放入垃圾评论文件夹。"
 
+#: class.akismet.php:632
+msgid "Comment discarded."
+msgstr "评论已丢弃。"
+
 #: class.akismet-rest-api.php:26 class.akismet-rest-api.php:122
 #: class.akismet-rest-api.php:135 class.akismet-rest-api.php:148
 msgid "A 12-character Akismet API key. Available at akismet.com/account"
@@ -577,6 +577,10 @@ msgstr "12 个字符的 Akismet API 密钥。 可在 akismet.com/account 上获�
 #: views/notice.php:126
 msgid "Your site can&#8217;t connect to the Akismet servers."
 msgstr "您的站点无法连接到Akismet服务器。"
+
+#: class.akismet-admin.php:298
+msgid "On this page, you are able to update your Akismet settings and view spam stats."
+msgstr "在此页面上，您可以更新您的Akismet设置并查看垃圾评论统计资料。"
 
 #. translators: %s is the wp-config.php file
 #: views/predefined.php:7
@@ -587,53 +591,23 @@ msgstr "在本站点的%s文件中已经定义了一个Akismet API密钥。"
 msgid "Manual configuration"
 msgstr "手动配置"
 
-#: class.akismet-admin.php:298
-msgid "On this page, you are able to update your Akismet settings and view spam stats."
-msgstr "在此页面上，您可以更新您的Akismet设置并查看垃圾评论统计资料。"
-
 #. Description of the plugin
 #: akismet.php
 msgid "Used by millions, Akismet is quite possibly the best way in the world to <strong>protect your blog from spam</strong>. Akismet Anti-spam keeps your site protected even while you sleep. To get started: activate the Akismet plugin and then go to your Akismet Settings page to set up your API key."
 msgstr "Akismet 已被数百万人使用，可能是世界上<strong>保护您的博客免受垃圾邮件侵害</strong>的最佳方法。即使在您睡觉时，Akismet 反垃圾邮件功能也能保护您的网站。开始使用：激活 Akismet 插件，然后进入 Akismet 设置页面设置 API 密钥。"
+
+#: views/enter.php:10
+msgid "Connect with API key"
+msgstr "使用 API 密钥连接"
 
 #: class-akismet-connector.php:129 class.akismet-admin.php:157
 #: class.akismet-admin.php:159
 msgid "Akismet Anti-spam"
 msgstr "Akismet 反垃圾评论"
 
-#: views/enter.php:10
-msgid "Connect with API key"
-msgstr "使用 API 密钥连接"
-
-#: views/setup-jetpack.php:69
-msgid "Connect with Jetpack"
-msgstr "与 Jetpack 连接"
-
 #: views/setup.php:13
 msgid "Eliminate spam from your site"
 msgstr "消除您站点的垃圾评论"
-
-#: views/notice.php:23
-msgid "Set up your Akismet account"
-msgstr "设置您的 Akismet 帐户"
-
-#: views/config.php:35
-msgid "Statistics"
-msgstr "统计数据"
-
-#: class.akismet-admin.php:1523
-msgid "Used by millions, Akismet is quite possibly the best way in the world to <strong>protect your blog from spam</strong>. It keeps your site protected even while you sleep. To get started, just go to <a href=\"admin.php?page=akismet-key-config\">your Akismet Settings page</a> to set up your API key."
-msgstr "已被数百万人使用，Akismet 很可能是世界上<strong>保护您的博客免受垃圾评论侵扰</strong>的最佳方式。即使在您睡觉时，它也能保护您的网站。 要开始使用，只需转至<a href=\"admin.php?page=akismet-key-config\">Akismet 设置页面</a>设置您的 API 密钥。"
-
-#: class.akismet-admin.php:1521
-msgid "Used by millions, Akismet is quite possibly the best way in the world to <strong>protect your blog from spam</strong>. Your site is fully configured and being protected, even while you sleep."
-msgstr "由千百万人使用，Akismet可能是保护您的站点免受垃圾评论<strong>的世界上最好的方式</strong>。 您的站点已完全配置并获得不间断的保护。"
-
-#. translators: %s: Number of comments.
-#: class.akismet-admin.php:1388
-msgid "%s comment was caught as spam."
-msgid_plural "%s comments were caught as spam."
-msgstr[0] "已捕获 %s 则垃圾评论。"
 
 #: class.akismet-admin.php:1385
 msgid "No comments were caught as spam."
@@ -649,15 +623,46 @@ msgstr[0] "Akismet 已检查 %s 则评论。"
 msgid "There were no comments to check. Akismet will only check comments awaiting moderation."
 msgstr "没有可供检查的评论。 Akismet 只会检查等待审核的评论。"
 
+#. translators: %s: Number of comments.
+#: class.akismet-admin.php:1388
+msgid "%s comment was caught as spam."
+msgid_plural "%s comments were caught as spam."
+msgstr[0] "已捕获 %s 则垃圾评论。"
+
+#: class.akismet-admin.php:1521
+msgid "Used by millions, Akismet is quite possibly the best way in the world to <strong>protect your blog from spam</strong>. Your site is fully configured and being protected, even while you sleep."
+msgstr "由千百万人使用，Akismet可能是保护您的站点免受垃圾评论<strong>的世界上最好的方式</strong>。 您的站点已完全配置并获得不间断的保护。"
+
+#: views/setup-jetpack.php:69
+msgid "Connect with Jetpack"
+msgstr "与 Jetpack 连接"
+
+#: views/notice.php:23
+msgid "Set up your Akismet account"
+msgstr "设置您的 Akismet 帐户"
+
+#: views/config.php:35
+msgid "Statistics"
+msgstr "统计数据"
+
+#: class.akismet-admin.php:1523
+msgid "Used by millions, Akismet is quite possibly the best way in the world to <strong>protect your blog from spam</strong>. It keeps your site protected even while you sleep. To get started, just go to <a href=\"admin.php?page=akismet-key-config\">your Akismet Settings page</a> to set up your API key."
+msgstr "已被数百万人使用，Akismet 很可能是世界上<strong>保护您的博客免受垃圾评论侵扰</strong>的最佳方式。即使在您睡觉时，它也能保护您的网站。 要开始使用，只需转至<a href=\"admin.php?page=akismet-key-config\">Akismet 设置页面</a>设置您的 API 密钥。"
+
+#. translators: %d: Comment ID.
+#: class.akismet-cli.php:42
+msgid "Failed to connect to Akismet."
+msgstr "连接Akismet失败。"
+
 #: class.akismet.php:1133
 msgid "Comment not found."
 msgstr "未找到评论。"
 
 #. translators: %d: Number of comments.
-#: class.akismet-cli.php:89
-msgid "%d comment could not be checked."
-msgid_plural "%d comments could not be checked."
-msgstr[0] "%d条评论无法被检查。"
+#: class.akismet-cli.php:82
+msgid "Processed %d comment."
+msgid_plural "Processed %d comments."
+msgstr[0] "处理了%d条评论。"
 
 #. translators: %d: Number of comments.
 #: class.akismet-cli.php:85
@@ -666,20 +671,15 @@ msgid_plural "%d comments moved to Spam."
 msgstr[0] "已将%d条评论移动到垃圾评论。"
 
 #. translators: %d: Number of comments.
-#: class.akismet-cli.php:82
-msgid "Processed %d comment."
-msgid_plural "Processed %d comments."
-msgstr[0] "处理了%d条评论。"
+#: class.akismet-cli.php:89
+msgid "%d comment could not be checked."
+msgid_plural "%d comments could not be checked."
+msgstr[0] "%d条评论无法被检查。"
 
 #. translators: %d: Comment ID.
-#: class.akismet-cli.php:45
-msgid "Comment #%d could not be checked."
-msgstr "评论#%d无法被检查。"
-
-#. translators: %d: Comment ID.
-#: class.akismet-cli.php:42
-msgid "Failed to connect to Akismet."
-msgstr "连接Akismet失败。"
+#: class.akismet-cli.php:36
+msgid "Comment #%d is spam."
+msgstr "#%d是垃圾评论。"
 
 #. translators: %d: Comment ID.
 #: class.akismet-cli.php:39
@@ -687,15 +687,9 @@ msgid "Comment #%d is not spam."
 msgstr "#%d不是垃圾评论。"
 
 #. translators: %d: Comment ID.
-#: class.akismet-cli.php:36
-msgid "Comment #%d is spam."
-msgstr "#%d是垃圾评论。"
-
-#. translators: %s: number of false positive spam flagged by Akismet
-#: views/config.php:64
-msgid "%s false positive"
-msgid_plural "%s false positives"
-msgstr[0] "%s假阳性"
+#: class.akismet-cli.php:45
+msgid "Comment #%d could not be checked."
+msgstr "评论#%d无法被检查。"
 
 #. translators: %s: number of spam missed by Akismet
 #: views/config.php:62
@@ -703,17 +697,34 @@ msgid "%s missed spam"
 msgid_plural "%s missed spam"
 msgstr[0] "%s错过的垃圾"
 
-#: views/notice.php:181
-msgid "You don&#8217;t have an Akismet plan."
-msgstr "您没有Akismet方案。"
+#. translators: %s: number of false positive spam flagged by Akismet
+#: views/config.php:64
+msgid "%s false positive"
+msgid_plural "%s false positives"
+msgstr[0] "%s假阳性"
 
 #: views/notice.php:148
 msgid "Your Akismet subscription is suspended."
 msgstr "您的Akismet订阅已被暂停。"
 
+#: views/notice.php:181
+msgid "You don&#8217;t have an Akismet plan."
+msgstr "您没有Akismet方案。"
+
 #: views/notice.php:137
 msgid "Your Akismet plan has been cancelled."
 msgstr "您的 Akismet 计划已被取消。"
+
+#: class.akismet-admin.php:247 class.akismet-admin.php:285
+#: class.akismet-admin.php:297
+msgid "Akismet filters out spam, so you can focus on more important things."
+msgstr "Akismet为您过滤垃圾，让您可以专注于更重要的事情。"
+
+#. translators: %s: Number of days.
+#: class.akismet-admin.php:1278
+msgid "Akismet has saved you %s day!"
+msgid_plural "Akismet has saved you %s days!"
+msgstr[0] "Akismet为您节省了%s天！"
 
 #. translators: %s: Number of minutes.
 #: class.akismet-admin.php:1284
@@ -727,16 +738,9 @@ msgid "Akismet has saved you %d hour!"
 msgid_plural "Akismet has saved you %d hours!"
 msgstr[0] "Akismet为您节省了%d小时！"
 
-#. translators: %s: Number of days.
-#: class.akismet-admin.php:1278
-msgid "Akismet has saved you %s day!"
-msgid_plural "Akismet has saved you %s days!"
-msgstr[0] "Akismet为您节省了%s天！"
-
-#: class.akismet-admin.php:247 class.akismet-admin.php:285
-#: class.akismet-admin.php:297
-msgid "Akismet filters out spam, so you can focus on more important things."
-msgstr "Akismet为您过滤垃圾，让您可以专注于更重要的事情。"
+#: views/notice.php:246
+msgid "The API key you entered could not be verified."
+msgstr "您输入的API密钥无法被验证。"
 
 #. translators: 1: URL, 2: hidden screen-reader text noting the link opens in a
 #. new tab.
@@ -744,45 +748,391 @@ msgstr "Akismet为您过滤垃圾，让您可以专注于更重要的事情。"
 msgid "The connection to akismet.com could not be established. Please refer to <a class=\"akismet-external-link\" href=\"%1$s\" target=\"_blank\" rel=\"noopener\">our guide about firewalls%2$s</a> and check your server configuration."
 msgstr "无法建立与 akismet.com 的连接。 请参阅<a class=\"akismet-external-link\" href=\"%1$s\" target=\"_blank\" rel=\"noopener\">我们关于防火墙的指南%2$s</a>，并检查您的服务器配置。"
 
-#: views/notice.php:246
-msgid "The API key you entered could not be verified."
-msgstr "您输入的API密钥无法被验证。"
-
-#: views/config.php:131
-msgid "All systems functional."
-msgstr "所有系统均正常运行。"
-
-#: views/config.php:130
-msgid "Enabled."
-msgstr "启用。"
-
-#: views/config.php:128
-msgid "Akismet encountered a problem with a previous SSL request and disabled it temporarily. It will begin using SSL for requests again shortly."
-msgstr "Akismet在早前进行SSL请求时遇到了错误并已暂时将其禁用。Akismet将随即恢复使用SSL作出请求。"
-
-#: views/config.php:127
-msgid "Temporarily disabled."
-msgstr "暂时禁用。"
+#: views/config.php:121
+msgid "Disabled."
+msgstr "已禁用。"
 
 #: views/config.php:122
 msgid "Your Web server cannot make SSL requests; contact your Web host and ask them to add support for SSL requests."
 msgstr "您的网站服务器不能作出SSL请求；请联系您的主机提供商并让他们加入SSL请求支持。"
 
-#: views/config.php:121
-msgid "Disabled."
-msgstr "已禁用。"
+#: views/config.php:127
+msgid "Temporarily disabled."
+msgstr "暂时禁用。"
 
-#: views/config.php:118
-msgid "SSL status"
-msgstr "SSL 状态"
+#: views/config.php:128
+msgid "Akismet encountered a problem with a previous SSL request and disabled it temporarily. It will begin using SSL for requests again shortly."
+msgstr "Akismet在早前进行SSL请求时遇到了错误并已暂时将其禁用。Akismet将随即恢复使用SSL作出请求。"
+
+#: views/config.php:130
+msgid "Enabled."
+msgstr "启用。"
+
+#: views/config.php:131
+msgid "All systems functional."
+msgstr "所有系统均正常运行。"
 
 #: class.akismet-admin.php:760
 msgid "This comment was reported as not spam."
 msgstr "此评论被报告为非垃圾评论。"
 
+#: views/config.php:118
+msgid "SSL status"
+msgstr "SSL 状态"
+
 #: class.akismet-admin.php:752
 msgid "This comment was reported as spam."
 msgstr "这条评论被报告为垃圾。"
+
+#. translators: The placeholder is an amount of time, like "7 seconds" or "3
+#. days" returned by the function human_time_diff().
+#: class.akismet-admin.php:829
+msgid "%s ago"
+msgstr "%s前"
+
+#. translators: The Akismet configuration page URL.
+#: class.akismet-admin.php:1146
+msgid "Please check your <a href=\"%s\">Akismet configuration</a> and contact your web host if problems persist."
+msgstr "请检查您的<a href=\"%s\">Akismet配置</a>，如果问题持续存在，请联系您的主机服务提供商。"
+
+#: views/config.php:318
+msgid "Active"
+msgstr "活跃"
+
+#: class.akismet-admin.php:309 views/config.php:141
+msgid "Comments"
+msgstr "评论"
+
+#: class.akismet-admin.php:647
+msgid "Awaiting spam check"
+msgstr "等待垃圾检查"
+
+#: class.akismet-admin.php:150 class.akismet-admin.php:305
+#: class.akismet-admin.php:856 views/config.php:88
+msgid "Settings"
+msgstr "设置"
+
+#: class.akismet-admin.php:340
+msgid "Cheatin&#8217; uh?"
+msgstr "开玩笑，呵？"
+
+#: class.akismet-admin.php:651
+msgid "Flagged as spam by Akismet"
+msgstr "由Akismet标记为垃圾评论"
+
+#: class.akismet-admin.php:675
+msgid "History"
+msgstr "历史"
+
+#: class.akismet-admin.php:653
+msgid "Cleared by Akismet"
+msgstr "由Akismet核查通过"
+
+#: class.akismet-admin.php:764
+msgid "Akismet caught this comment as spam during an automatic retry."
+msgstr "经过自动重新检查，Akismet认定这是垃圾评论。"
+
+#: class.akismet-admin.php:675 class.akismet-admin.php:683
+msgid "View comment history"
+msgstr "查看评论历史"
+
+#: class.akismet-admin.php:106 class.akismet-admin.php:1538
+msgid "Akismet"
+msgstr "Akismet"
+
+#. translators: %s: Username.
+#: class.akismet-admin.php:659
+msgid "Flagged as spam by %s"
+msgstr "由%s标记为垃圾"
+
+#. translators: %s: Username.
+#: class.akismet-admin.php:662
+msgid "Un-spammed by %s"
+msgstr "由%s取消标记为垃圾"
+
+#: class.akismet-widget.php:36
+msgid "Title:"
+msgstr "标题："
+
+#: class.akismet-admin.php:284
+msgid "Akismet Stats"
+msgstr "Akismet统计"
+
+#: class.akismet-admin.php:208
+msgid "Remove this URL"
+msgstr "移除此URL"
+
+#: class.akismet-admin.php:209
+msgid "Removing..."
+msgstr "正在移除…"
+
+#: class.akismet-admin.php:210
+msgid "URL removed"
+msgstr "URL已移除"
+
+#: class.akismet-admin.php:211
+msgid "(undo)"
+msgstr "（撤销）"
+
+#: class.akismet-admin.php:212
+msgid "Re-adding..."
+msgstr "重新加入…"
+
+#: class.akismet-admin.php:244 class.akismet-admin.php:282
+#: class.akismet-admin.php:294
+msgid "Overview"
+msgstr "概述"
+
+#: class.akismet-admin.php:246 class.akismet-admin.php:257
+#: class.akismet-admin.php:269
+msgid "Akismet Setup"
+msgstr "Akismet设置"
+
+#: class.akismet-admin.php:255
+msgid "New to Akismet"
+msgstr "首次接触Akismet"
+
+#: class.akismet-admin.php:267
+msgid "Enter an API Key"
+msgstr "请输入API密钥"
+
+#: class.akismet-admin.php:273
+msgid "Click the Use this Key button."
+msgstr "点击“使用此密钥”按钮。"
+
+#: class.akismet-admin.php:296 class.akismet-admin.php:307
+#: class.akismet-admin.php:320
+msgid "Akismet Configuration"
+msgstr "Akismet配置"
+
+#: class.akismet-admin.php:308
+msgid "API Key"
+msgstr "API密钥"
+
+#: class.akismet-admin.php:308
+msgid "Enter/remove an API key."
+msgstr "输入/移除API密钥。"
+
+#: class.akismet-admin.php:318 views/config.php:297
+msgid "Account"
+msgstr "帐户"
+
+#: class.akismet-admin.php:321
+msgid "Subscription Type"
+msgstr "订阅类型"
+
+#: class.akismet-admin.php:322 views/config.php:306
+msgid "Status"
+msgstr "状态"
+
+#: class.akismet-admin.php:334
+msgid "Akismet Support"
+msgstr "Akismet支持"
+
+#. translators: 1: Akismet website URL, 2: Comments page URL, 3: Number of spam
+#. comments.
+#: class.akismet-admin.php:425
+msgid "<a href=\"%1$s\">Akismet</a> has protected your site from <a href=\"%2$s\">%3$s spam comment</a>."
+msgid_plural "<a href=\"%1$s\">Akismet</a> has protected your site from <a href=\"%2$s\">%3$s spam comments</a>."
+msgstr[0] "<a href=\"%1$s\">Akismet</a>为您的站点阻挡了<a href=\"%2$s\">%3$s条垃圾评论</a>。"
+
+#. translators: %s: Number of comments.
+#: class.akismet-admin.php:701
+msgid "%s approved"
+msgid_plural "%s approved"
+msgstr[0] "%s获准"
+
+#: class.akismet-admin.php:1274
+msgid "Cleaning up spam takes time."
+msgstr "清除垃圾评论需要时间。"
+
+#: class.akismet-widget.php:31 class.akismet-widget.php:66
+msgid "Spam Blocked"
+msgstr "已阻挡的垃圾评论"
+
+#: views/config.php:47
+msgid "Past six months"
+msgstr "过去六个月"
+
+#: views/config.php:49 views/config.php:54
+msgid "Spam blocked"
+msgid_plural "Spam blocked"
+msgstr[0] "已阻挡的垃圾评论"
+
+#: views/config.php:52
+msgid "All time"
+msgstr "所有时间"
+
+#: views/config.php:339
+msgid "Upgrade"
+msgstr "升级"
+
+#: views/config.php:339
+msgid "Change"
+msgstr "更改"
+
+#. translators: 1: Akismet website URL, 2: Number of spam comments.
+#: class.akismet-admin.php:442
+msgid "<a href=\"%1$s\">Akismet</a> has protected your site from %2$s spam comment already. "
+msgid_plural "<a href=\"%1$s\">Akismet</a> has protected your site from %2$s spam comments already. "
+msgstr[0] "<a href=\"%1$s\">Akismet</a>已经为您的站点阻挡了%2$s条垃圾评论。"
+
+#. translators: 1: Number of comments, 2: Comments page URL.
+#: class.akismet-admin.php:461
+msgid "There&#8217;s <a href=\"%2$s\">%1$s comment</a> in your spam queue right now."
+msgid_plural "There are <a href=\"%2$s\">%1$s comments</a> in your spam queue right now."
+msgstr[0] "垃圾评论审核队列中有<a href=\"%2$s\">%1$s条评论</a>待审。"
+
+#: class.akismet-admin.php:725
+msgid "Akismet re-checked and caught this comment as spam."
+msgstr "Akismet重新检查了该评论，并认为这是垃圾评论。"
+
+#: class.akismet-admin.php:728
+msgid "Akismet caught this comment as spam."
+msgstr "Akismet认为这是垃圾评论。"
+
+#: class.akismet-admin.php:731
+msgid "Akismet re-checked and cleared this comment."
+msgstr "Akismet重新检查了该评论，并认为这不是垃圾评论。"
+
+#: class.akismet-admin.php:734
+msgid "Akismet cleared this comment."
+msgstr "Akismet认为这不是垃圾评论。"
+
+#. translators: The placeholder is a username.
+#: class.akismet-admin.php:750
+msgid "%s reported this comment as spam."
+msgstr "%s报告此评论为垃圾。"
+
+#. translators: The placeholder is a username.
+#: class.akismet-admin.php:758
+msgid "%s reported this comment as not spam."
+msgstr "%s报告此评论不是垃圾。"
+
+#. translators: The placeholder is an error response returned by the API
+#. server.
+#: class.akismet-admin.php:772
+msgid "Akismet was unable to check this comment (response: %s) but will automatically retry later."
+msgstr "Akismet未能检查此评论（响应：%s）但将会稍后自动重试。"
+
+#. translators: The placeholder is an error response returned by the API
+#. server.
+#: class.akismet-admin.php:780
+msgid "Akismet was unable to recheck this comment (response: %s)."
+msgstr "Akismet未能重新检查此评论（响应：%s）。"
+
+#. translators: %1$s is a username; %2$s is a short string (like 'spam' or
+#. 'approved') denoting the new comment status.
+#: class.akismet-admin.php:815
+msgid "%1$s changed the comment status to %2$s."
+msgstr "%1$s将评论状态修改为%2$s。"
+
+#: views/notice.php:170
+msgid "There is a problem with your API key."
+msgstr "您输入的API密钥有问题。"
+
+#: views/notice.php:110
+msgid "Network functions are disabled."
+msgstr "网络功能已被禁用。"
+
+#: views/notice.php:33 views/notice.php:43
+msgid "Akismet has detected a problem."
+msgstr "Akismet发现了问题。"
+
+#: views/config.php:314
+msgid "Missing"
+msgstr "缺失"
+
+#: views/config.php:312
+msgid "Suspended"
+msgstr "暂停"
+
+#: views/config.php:310
+msgid "Cancelled"
+msgstr "取消"
+
+#: views/config.php:57
+msgid "Accuracy"
+msgstr "精确度"
+
+#: class.akismet-admin.php:331
+msgid "For more information:"
+msgstr "需要更多信息："
+
+#: class.akismet-admin.php:333
+msgid "Akismet FAQ"
+msgstr "Akismet常见问题解答"
+
+#: class.akismet-admin.php:321
+msgid "The Akismet subscription plan"
+msgstr "Akismet订阅方案"
+
+#: class.akismet-admin.php:322
+msgid "The subscription status - active, cancelled or suspended"
+msgstr "订阅状态——活跃、取消或暂停"
+
+#: class.akismet-admin.php:310
+msgid "Strictness"
+msgstr "严格度"
+
+#: class.akismet-admin.php:309
+msgid "Show the number of approved comments beside each comment author in the comments list page."
+msgstr "在评论列表页在评论作者名旁显示已获准的评论数量。"
+
+#: class.akismet-admin.php:286
+msgid "On this page, you are able to view stats on spam filtered on your site."
+msgstr "在这页上，您将能够查看您的站点上的垃圾统计。"
+
+#: class.akismet-admin.php:272
+msgid "Copy and paste the API key into the text field."
+msgstr "将API密钥复制粘贴进文本框。"
+
+#: class.akismet-admin.php:270
+msgid "If you already have an API key"
+msgstr "如果您已经有一个API密钥"
+
+#. translators: %s: a link to the signup page with the text 'Akismet.com'.
+#: class.akismet-admin.php:260
+msgid "Sign up for an account on %s to get an API Key."
+msgstr "在%s注册账户来得到一个API密钥。"
+
+#: class.akismet-admin.php:258
+msgid "You need to enter an API key to activate the Akismet service on your site."
+msgstr "您需要输入API密钥来在您的站点上激活Akismet功能。"
+
+#: class.akismet-admin.php:248
+msgid "On this page, you are able to set up the Akismet plugin."
+msgstr "在这页上，您将能够设置您的Akismet插件。"
+
+#. translators: %s: Akismet website URL.
+#: class.akismet-admin.php:453
+msgid "<a href=\"%s\">Akismet</a> blocks spam from getting to your blog. "
+msgstr "<a href=\"%s\">Akismet</a>保护您的博客，使其免受垃圾评论的困扰。"
+
+#. translators: The placeholder is the number of pieces of spam blocked by
+#. Akismet.
+#: class.akismet-widget.php:157
+msgid "<strong class=\"count\">%1$s spam</strong> blocked by <strong>Akismet</strong>"
+msgid_plural "<strong class=\"count\">%1$s spam</strong> blocked by <strong>Akismet</strong>"
+msgstr[0] "<strong class=\"count\">%1$s条垃圾评论</strong>已被<strong>Akismet</strong>阻挡"
+
+#. translators: 1: WordPress documentation URL, 2: Akismet download URL.
+#: class.akismet.php:2103
+msgid "Please <a href=\"%1$s\">upgrade WordPress</a> to a current version, or <a href=\"%2$s\">downgrade to version 2.4 of the Akismet plugin</a>."
+msgstr "请<a href=\"%1$s\">升级WordPress</a>，或<a href=\"%2$s\">将Akismet插件降级至2.4版本</a>。"
+
+#: class.akismet-admin.php:421
+msgctxt "comments"
+msgid "Spam"
+msgstr "垃圾评论"
+
+#: views/config.php:278
+msgid "Disconnect this account"
+msgstr "断开此帐户的连接"
+
+#: views/config.php:183
+msgid "Always put spam in the Spam folder for review."
+msgstr "总是将垃圾评论放入垃圾评论目录以便审阅。"
 
 #. Author URI of the plugin
 #: akismet.php
@@ -806,252 +1156,21 @@ msgstr "联系 Akismet 支持"
 msgid "The key you entered is invalid. Please double-check it."
 msgstr "您输入的密钥无效。请仔细检查。"
 
-#: views/notice.php:170
-msgid "There is a problem with your API key."
-msgstr "您输入的API密钥有问题。"
-
-#. translators: 1: URL, 2: hidden screen-reader text noting the link opens in a
-#. new tab.
-#: views/notice.php:130
-msgid "Your firewall may be blocking Akismet from connecting to its API. Please contact your host and refer to <a class=\"akismet-external-link\" href=\"%1$s\" target=\"_blank\" rel=\"noopener\">our guide about firewalls%2$s</a>"
-msgstr "您的防火墙可能会阻止 Akismet 连接到其 API。 请联系您的托管服务提供商，并参阅<a class=\"akismet-external-link\" href=\"%1$s\" target=\"_blank\" rel=\"noopener\">我们关于防火墙的指南%2$s</a>"
-
-#: views/notice.php:110
-msgid "Network functions are disabled."
-msgstr "网络功能已被禁用。"
-
-#. translators: The placeholder is an error code returned by Akismet.
-#: views/notice.php:83
-msgid "Akismet error code: %s"
-msgstr "Akismet 错误代码：%s"
-
 #: views/notice.php:34
 msgid "Some comments have not yet been checked for spam by Akismet. They have been temporarily held for moderation and will automatically be rechecked later."
 msgstr "部分评论尚未经过 Akismet 检查是否为垃圾评论。它们已被暂时搁置以待审核，稍后将自动重新检查。"
-
-#: views/notice.php:33 views/notice.php:43
-msgid "Akismet has detected a problem."
-msgstr "Akismet发现了问题。"
-
-#: views/config.php:339
-msgid "Change"
-msgstr "更改"
-
-#: views/config.php:339
-msgid "Upgrade"
-msgstr "升级"
-
-#: views/config.php:324
-msgid "Next billing date"
-msgstr "下个付款日"
-
-#: views/config.php:318
-msgid "Active"
-msgstr "活跃"
-
-#: views/config.php:316
-msgid "No subscription found"
-msgstr "未找到订阅"
-
-#: views/config.php:314
-msgid "Missing"
-msgstr "缺失"
-
-#: views/config.php:312
-msgid "Suspended"
-msgstr "暂停"
-
-#: views/config.php:310
-msgid "Cancelled"
-msgstr "取消"
-
-#: views/config.php:286
-msgid "Save changes"
-msgstr "保存更改"
-
-#: views/config.php:278
-msgid "Disconnect this account"
-msgstr "断开此帐户的连接"
 
 #: views/config.php:190
 msgid "Note:"
 msgstr "注意："
 
-#: views/config.php:183
-msgid "Always put spam in the Spam folder for review."
-msgstr "总是将垃圾评论放入垃圾评论目录以便审阅。"
-
 #: views/config.php:175
 msgid "Silently discard the worst and most pervasive spam so I never see it."
 msgstr "自动丢弃显而易见的广告，来个眼不见为净。"
 
-#: views/config.php:169
-msgid "Akismet Anti-spam strictness"
-msgstr "Akismet 反垃圾评论严密度"
-
-#: views/config.php:156
-msgid "Show the number of approved comments beside each comment author."
-msgstr "在每个评论作者旁边显示已批准评论的数量。"
-
-#: views/config.php:57
-msgid "Accuracy"
-msgstr "精确度"
-
-#: views/config.php:52
-msgid "All time"
-msgstr "所有时间"
-
-#: views/config.php:49 views/config.php:54
-msgid "Spam blocked"
-msgid_plural "Spam blocked"
-msgstr[0] "已阻挡的垃圾评论"
-
-#: views/config.php:47
-msgid "Past six months"
-msgstr "过去六个月"
-
-#. translators: 1: WordPress documentation URL, 2: Akismet download URL.
-#: class.akismet.php:2103
-msgid "Please <a href=\"%1$s\">upgrade WordPress</a> to a current version, or <a href=\"%2$s\">downgrade to version 2.4 of the Akismet plugin</a>."
-msgstr "请<a href=\"%1$s\">升级WordPress</a>，或<a href=\"%2$s\">将Akismet插件降级至2.4版本</a>。"
-
-#. translators: 1: Current Akismet version number, 2: Minimum WordPress version
-#. number required.
-#: class.akismet.php:2101
-msgid "Akismet %1$s requires WordPress %2$s or higher."
-msgstr "Akismet %1$s 需要 WordPress %2$s 或更高版本。"
-
 #: class.akismet-admin.php:767
 msgid "Akismet cleared this comment during an automatic retry."
 msgstr "Akismet 在自动重试期间清除了此评论。"
-
-#: class.akismet-admin.php:764
-msgid "Akismet caught this comment as spam during an automatic retry."
-msgstr "经过自动重新检查，Akismet认定这是垃圾评论。"
-
-#. translators: The placeholder is a username.
-#: class.akismet-admin.php:758
-msgid "%s reported this comment as not spam."
-msgstr "%s报告此评论不是垃圾。"
-
-#. translators: The placeholder is a username.
-#: class.akismet-admin.php:750
-msgid "%s reported this comment as spam."
-msgstr "%s报告此评论为垃圾。"
-
-#. translators: %1$s is a username; %2$s is a short string (like 'spam' or
-#. 'approved') denoting the new comment status.
-#: class.akismet-admin.php:815
-msgid "%1$s changed the comment status to %2$s."
-msgstr "%1$s将评论状态修改为%2$s。"
-
-#. translators: The placeholder is an error response returned by the API
-#. server.
-#: class.akismet-admin.php:772
-msgid "Akismet was unable to check this comment (response: %s) but will automatically retry later."
-msgstr "Akismet未能检查此评论（响应：%s）但将会稍后自动重试。"
-
-#: class.akismet-admin.php:734
-msgid "Akismet cleared this comment."
-msgstr "Akismet认为这不是垃圾评论。"
-
-#. translators: The placeholder is a short string (like 'spam' or 'approved')
-#. denoting the new comment status.
-#: class.akismet-admin.php:809
-msgid "Comment status was changed to %s"
-msgstr "评论状态已更改为 %s"
-
-#: class.akismet-admin.php:728
-msgid "Akismet caught this comment as spam."
-msgstr "Akismet认为这是垃圾评论。"
-
-#. translators: The placeholder is the number of pieces of spam blocked by
-#. Akismet.
-#: class.akismet-widget.php:157
-msgid "<strong class=\"count\">%1$s spam</strong> blocked by <strong>Akismet</strong>"
-msgid_plural "<strong class=\"count\">%1$s spam</strong> blocked by <strong>Akismet</strong>"
-msgstr[0] "<strong class=\"count\">%1$s条垃圾评论</strong>已被<strong>Akismet</strong>阻挡"
-
-#: class.akismet-widget.php:36
-msgid "Title:"
-msgstr "标题："
-
-#: class.akismet-widget.php:31 class.akismet-widget.php:66
-msgid "Spam Blocked"
-msgstr "已阻挡的垃圾评论"
-
-#: class.akismet-widget.php:18
-msgid "Display the number of spam comments Akismet has caught"
-msgstr "显示 Akismet 捕获的垃圾评论数量"
-
-#: class.akismet-widget.php:17
-msgid "Akismet Widget"
-msgstr "Akismet 小工具"
-
-#: class.akismet-admin.php:1274
-msgid "Cleaning up spam takes time."
-msgstr "清除垃圾评论需要时间。"
-
-#. translators: The Akismet configuration page URL.
-#: class.akismet-admin.php:1146
-msgid "Please check your <a href=\"%s\">Akismet configuration</a> and contact your web host if problems persist."
-msgstr "请检查您的<a href=\"%s\">Akismet配置</a>，如果问题持续存在，请联系您的主机服务提供商。"
-
-#. translators: The placeholder is an amount of time, like "7 seconds" or "3
-#. days" returned by the function human_time_diff().
-#: class.akismet-admin.php:829
-msgid "%s ago"
-msgstr "%s前"
-
-#. translators: %s: Number of comments.
-#: class.akismet-admin.php:701
-msgid "%s approved"
-msgid_plural "%s approved"
-msgstr[0] "%s获准"
-
-#: class.akismet-admin.php:675
-msgid "History"
-msgstr "历史"
-
-#: class.akismet-admin.php:675 class.akismet-admin.php:683
-msgid "View comment history"
-msgstr "查看评论历史"
-
-#. translators: %s: Username.
-#: class.akismet-admin.php:662
-msgid "Un-spammed by %s"
-msgstr "由%s取消标记为垃圾"
-
-#. translators: %s: Username.
-#: class.akismet-admin.php:659
-msgid "Flagged as spam by %s"
-msgstr "由%s标记为垃圾"
-
-#: class.akismet-admin.php:653
-msgid "Cleared by Akismet"
-msgstr "由Akismet核查通过"
-
-#: class.akismet-admin.php:651
-msgid "Flagged as spam by Akismet"
-msgstr "由Akismet标记为垃圾评论"
-
-#: class.akismet-admin.php:647
-msgid "Awaiting spam check"
-msgstr "等待垃圾检查"
-
-#. translators: The placeholder is an error response returned by the API
-#. server.
-#: class.akismet-admin.php:780
-msgid "Akismet was unable to recheck this comment (response: %s)."
-msgstr "Akismet未能重新检查此评论（响应：%s）。"
-
-#: class.akismet-admin.php:731
-msgid "Akismet re-checked and cleared this comment."
-msgstr "Akismet重新检查了该评论，并认为这不是垃圾评论。"
-
-#: class.akismet-admin.php:725
-msgid "Akismet re-checked and caught this comment as spam."
-msgstr "Akismet重新检查了该评论，并认为这是垃圾评论。"
 
 #: class.akismet-admin.php:535
 msgid "Check for Spam"
@@ -1062,179 +1181,60 @@ msgstr "检查垃圾评论"
 msgid "There&#8217;s nothing in your <a href='%s'>spam queue</a> at the moment."
 msgstr "目前，您的 <a href='%s'> 垃圾评论列表 </a> 为空。"
 
-#. translators: 1: Number of comments, 2: Comments page URL.
-#: class.akismet-admin.php:461
-msgid "There&#8217;s <a href=\"%2$s\">%1$s comment</a> in your spam queue right now."
-msgid_plural "There are <a href=\"%2$s\">%1$s comments</a> in your spam queue right now."
-msgstr[0] "垃圾评论审核队列中有<a href=\"%2$s\">%1$s条评论</a>待审。"
+#. translators: The placeholder is an error code returned by Akismet.
+#: views/notice.php:83
+msgid "Akismet error code: %s"
+msgstr "Akismet 错误代码：%s"
 
-#. translators: %s: Akismet website URL.
-#: class.akismet-admin.php:453
-msgid "<a href=\"%s\">Akismet</a> blocks spam from getting to your blog. "
-msgstr "<a href=\"%s\">Akismet</a>保护您的博客，使其免受垃圾评论的困扰。"
+#: views/config.php:324
+msgid "Next billing date"
+msgstr "下个付款日"
 
-#. translators: 1: Akismet website URL, 2: Number of spam comments.
-#: class.akismet-admin.php:442
-msgid "<a href=\"%1$s\">Akismet</a> has protected your site from %2$s spam comment already. "
-msgid_plural "<a href=\"%1$s\">Akismet</a> has protected your site from %2$s spam comments already. "
-msgstr[0] "<a href=\"%1$s\">Akismet</a>已经为您的站点阻挡了%2$s条垃圾评论。"
+#: views/config.php:316
+msgid "No subscription found"
+msgstr "未找到订阅"
 
-#. translators: 1: Akismet website URL, 2: Comments page URL, 3: Number of spam
-#. comments.
-#: class.akismet-admin.php:425
-msgid "<a href=\"%1$s\">Akismet</a> has protected your site from <a href=\"%2$s\">%3$s spam comment</a>."
-msgid_plural "<a href=\"%1$s\">Akismet</a> has protected your site from <a href=\"%2$s\">%3$s spam comments</a>."
-msgstr[0] "<a href=\"%1$s\">Akismet</a>为您的站点阻挡了<a href=\"%2$s\">%3$s条垃圾评论</a>。"
+#: views/config.php:286
+msgid "Save changes"
+msgstr "保存更改"
 
-#: class.akismet-admin.php:421
-msgctxt "comments"
-msgid "Spam"
-msgstr "垃圾评论"
+#: views/config.php:156
+msgid "Show the number of approved comments beside each comment author."
+msgstr "在每个评论作者旁边显示已批准评论的数量。"
 
-#: class.akismet-admin.php:340
-msgid "Cheatin&#8217; uh?"
-msgstr "开玩笑，呵？"
+#. translators: The placeholder is a short string (like 'spam' or 'approved')
+#. denoting the new comment status.
+#: class.akismet-admin.php:809
+msgid "Comment status was changed to %s"
+msgstr "评论状态已更改为 %s"
 
-#: class.akismet-admin.php:334
-msgid "Akismet Support"
-msgstr "Akismet支持"
+#: class.akismet-widget.php:18
+msgid "Display the number of spam comments Akismet has caught"
+msgstr "显示 Akismet 捕获的垃圾评论数量"
 
-#: class.akismet-admin.php:333
-msgid "Akismet FAQ"
-msgstr "Akismet常见问题解答"
-
-#: class.akismet-admin.php:331
-msgid "For more information:"
-msgstr "需要更多信息："
-
-#: class.akismet-admin.php:322
-msgid "The subscription status - active, cancelled or suspended"
-msgstr "订阅状态——活跃、取消或暂停"
-
-#: class.akismet-admin.php:322 views/config.php:306
-msgid "Status"
-msgstr "状态"
-
-#: class.akismet-admin.php:321
-msgid "The Akismet subscription plan"
-msgstr "Akismet订阅方案"
-
-#: class.akismet-admin.php:321
-msgid "Subscription Type"
-msgstr "订阅类型"
-
-#: class.akismet-admin.php:318 views/config.php:297
-msgid "Account"
-msgstr "帐户"
+#: class.akismet-widget.php:17
+msgid "Akismet Widget"
+msgstr "Akismet 小工具"
 
 #: class.akismet-admin.php:310
 msgid "Choose to either discard the worst spam automatically or to always put all spam in spam folder."
 msgstr "选择自动舍弃最严重的垃圾评论，或是始终将所有垃圾评论移至垃圾文件夹。"
 
-#: class.akismet-admin.php:310
-msgid "Strictness"
-msgstr "严格度"
+#: views/config.php:169
+msgid "Akismet Anti-spam strictness"
+msgstr "Akismet 反垃圾评论严密度"
 
-#: class.akismet-admin.php:309
-msgid "Show the number of approved comments beside each comment author in the comments list page."
-msgstr "在评论列表页在评论作者名旁显示已获准的评论数量。"
+#. translators: 1: Current Akismet version number, 2: Minimum WordPress version
+#. number required.
+#: class.akismet.php:2101
+msgid "Akismet %1$s requires WordPress %2$s or higher."
+msgstr "Akismet %1$s 需要 WordPress %2$s 或更高版本。"
 
-#: class.akismet-admin.php:309 views/config.php:141
-msgid "Comments"
-msgstr "评论"
-
-#: class.akismet-admin.php:308
-msgid "Enter/remove an API key."
-msgstr "输入/移除API密钥。"
-
-#: class.akismet-admin.php:308
-msgid "API Key"
-msgstr "API密钥"
-
-#: class.akismet-admin.php:296 class.akismet-admin.php:307
-#: class.akismet-admin.php:320
-msgid "Akismet Configuration"
-msgstr "Akismet配置"
-
-#: class.akismet-admin.php:286
-msgid "On this page, you are able to view stats on spam filtered on your site."
-msgstr "在这页上，您将能够查看您的站点上的垃圾统计。"
-
-#: class.akismet-admin.php:284
-msgid "Akismet Stats"
-msgstr "Akismet统计"
-
-#: class.akismet-admin.php:273
-msgid "Click the Use this Key button."
-msgstr "点击“使用此密钥”按钮。"
-
-#: class.akismet-admin.php:272
-msgid "Copy and paste the API key into the text field."
-msgstr "将API密钥复制粘贴进文本框。"
-
-#: class.akismet-admin.php:270
-msgid "If you already have an API key"
-msgstr "如果您已经有一个API密钥"
-
-#: class.akismet-admin.php:267
-msgid "Enter an API Key"
-msgstr "请输入API密钥"
-
-#. translators: %s: a link to the signup page with the text 'Akismet.com'.
-#: class.akismet-admin.php:260
-msgid "Sign up for an account on %s to get an API Key."
-msgstr "在%s注册账户来得到一个API密钥。"
-
-#: class.akismet-admin.php:258
-msgid "You need to enter an API key to activate the Akismet service on your site."
-msgstr "您需要输入API密钥来在您的站点上激活Akismet功能。"
-
-#: class.akismet-admin.php:255
-msgid "New to Akismet"
-msgstr "首次接触Akismet"
-
-#: class.akismet-admin.php:248
-msgid "On this page, you are able to set up the Akismet plugin."
-msgstr "在这页上，您将能够设置您的Akismet插件。"
-
-#: class.akismet-admin.php:246 class.akismet-admin.php:257
-#: class.akismet-admin.php:269
-msgid "Akismet Setup"
-msgstr "Akismet设置"
-
-#: class.akismet-admin.php:244 class.akismet-admin.php:282
-#: class.akismet-admin.php:294
-msgid "Overview"
-msgstr "概述"
-
-#: class.akismet-admin.php:212
-msgid "Re-adding..."
-msgstr "重新加入…"
-
-#: class.akismet-admin.php:211
-msgid "(undo)"
-msgstr "（撤销）"
-
-#: class.akismet-admin.php:210
-msgid "URL removed"
-msgstr "URL已移除"
-
-#: class.akismet-admin.php:209
-msgid "Removing..."
-msgstr "正在移除…"
-
-#: class.akismet-admin.php:208
-msgid "Remove this URL"
-msgstr "移除此URL"
-
-#: class.akismet-admin.php:106 class.akismet-admin.php:1538
-msgid "Akismet"
-msgstr "Akismet"
-
-#: class.akismet-admin.php:150 class.akismet-admin.php:305
-#: class.akismet-admin.php:856 views/config.php:88
-msgid "Settings"
-msgstr "设置"
+#. translators: 1: URL, 2: hidden screen-reader text noting the link opens in a
+#. new tab.
+#: views/notice.php:130
+msgid "Your firewall may be blocking Akismet from connecting to its API. Please contact your host and refer to <a class=\"akismet-external-link\" href=\"%1$s\" target=\"_blank\" rel=\"noopener\">our guide about firewalls%2$s</a>"
+msgstr "您的防火墙可能会阻止 Akismet 连接到其 API。 请联系您的托管服务提供商，并参阅<a class=\"akismet-external-link\" href=\"%1$s\" target=\"_blank\" rel=\"noopener\">我们关于防火墙的指南%2$s</a>"
 
 #: class.akismet-admin.php:103
 msgid "Comment History"
